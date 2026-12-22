@@ -99,6 +99,14 @@
       [".dimension-question"], ["[data-prompt-label]"],
       ["[name=ep129-focus]:not(#ep129-focus-6)", "#ep129-focus-q"]
     ],
+    EP131: [
+      ["#ep131-issue"],
+      ["[name=ep131-image]", "#ep131-image-other"],
+      ["[name=ep131-goal]", "#ep131-goal-other"],
+      ["[name=ep131-price]", "#ep131-price-other"],
+      ["[name=ep131-worth]"],
+      ["#ep131-reason"]
+    ],
     EP1: [["#ep1-core-feeling"], ["#ep1-specific-feeling"], ["#ep1-event"], ["#ep1-thought"]],
     EP2: [
       ["#ep2-w1-context"],
