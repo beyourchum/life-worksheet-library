@@ -2,6 +2,25 @@
   const worksheet = document.querySelector('.worksheet');
   if (!worksheet) return;
 
+  // Print only active answers, preserving edits if the reader switches back.
+  const conditionalAnswers = worksheet.querySelectorAll('input[data-answer-when-checked],textarea[data-answer-when-checked]');
+  if (conditionalAnswers.length) {
+    const inactiveAnswers = new Map();
+    window.addEventListener('beforeprint', () => {
+      for (const input of conditionalAnswers) {
+        const choice = worksheet.querySelector(input.dataset.answerWhenChecked);
+        if (choice && !choice.checked && input.value && !inactiveAnswers.has(input)) {
+          inactiveAnswers.set(input, input.value);
+          input.value = '';
+        }
+      }
+    });
+    window.addEventListener('afterprint', () => {
+      for (const [input, value] of inactiveAnswers) input.value = value;
+      inactiveAnswers.clear();
+    });
+  }
+
   const practiceHints = [...worksheet.querySelectorAll('details[data-practice-hint]')];
   if (practiceHints.length) {
     let beforePrint;

@@ -118,6 +118,23 @@
       ["#ep6-w3-action", "#ep6-w3-when"],
       ["#ep6-w3-reminder"]
     ],
+    EP7: [
+      ["[name=ep7-change]", "#ep7-change-other-text"],
+      ["#ep7-time"],
+      ["#ep7-facts"],
+      ["[name=ep7-feelings]", "#ep7-feelings-other-text"],
+      ["#ep7-guess"],
+      ["[name=ep7-need]", "#ep7-need-other-text"],
+      ["#ep7-feeling"],
+      ["#ep7-observed"],
+      ["#ep7-request"],
+      ["#ep7-propose-time"],
+      ["#ep7-own-action"],
+      ["#ep7-partner-action"],
+      ["#ep7-try-time"],
+      ["#ep7-check"],
+      ["#ep7-boundary"]
+    ],
     EP8: [
       ["#ep8-w1-event"],
       ["#ep8-w1-own-action"],
@@ -700,7 +717,12 @@
       try { return [...worksheet.querySelectorAll(selector)]; }
       catch (_) { return []; }
     });
-    return [...new Set(matched.map(answerFor).filter(Boolean))].join("、");
+    const values = matched.map(control => {
+      const value = answerFor(control);
+      const label = control.dataset.promptLabel;
+      return value && label ? `${label}：${value}` : value;
+    }).filter(Boolean);
+    return [...new Set(values)].join(matched.some(control => control.dataset.promptLabel) ? "；" : "、");
   };
   const bindingIsConfigured = (binding) => {
     if (!Array.isArray(binding)) return typeof binding?.manual === "string" && Boolean(binding.manual.trim());
