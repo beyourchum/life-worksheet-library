@@ -188,6 +188,10 @@
       ["#ep12-permission"], ["#ep12-closing"],
       ["#ep12-time"], ["#ep12-place"], ["#ep12-person"], ["#ep12-action"]
     ],
+    EP130: [
+      ["#ep130-person"], ["#ep130-original"], ["#ep130-past"], ["#ep130-goal"],
+      ["[name=ep130-help]", "#ep130-help-other"]
+    ],
     EP124: [
       ["[name=ep124-next-choice]", "#ep124-next-other"],
       ["#ep124-next"]

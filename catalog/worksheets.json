@@ -5545,5 +5545,51 @@
     },
     "worksheetUrl": "worksheets/EP8/",
     "videoUrl": "https://www.youtube.com/watch?v=w_7dZv0kWZw"
+  },
+  {
+    "ep": "EP130",
+    "title": "把想問的事寫成一個具體的問題",
+    "summary": "想請人幫忙，卻只說得出「可以幫我看看嗎？」從一個真實問題出發，分三次寫清楚情境、背景和請求。",
+    "category": "練習邀請他人一起溝通",
+    "searchTerms": {
+      "situations": [
+        "請同學看報告",
+        "請教老師選課",
+        "問朋友怎麼訂住宿",
+        "想請人幫忙",
+        "不知道怎麼開口"
+      ],
+      "feelings": [
+        "怕問不清楚",
+        "擔心打擾別人",
+        "不知道從何說起",
+        "卡住",
+        "不好意思問"
+      ],
+      "decisions": [
+        "該問誰",
+        "要補充哪些背景",
+        "怎麼提出請求",
+        "怎麼問才具體",
+        "想得到什麼答案"
+      ],
+      "phrases": [
+        "可以幫我看看嗎",
+        "怎麼問別人才知道怎麼幫你",
+        "好問題的三個關鍵",
+        "我這樣做對嗎",
+        "怎麼問問題"
+      ],
+      "concepts": [
+        "提問",
+        "求助",
+        "情境",
+        "背景資訊",
+        "請求",
+        "溝通"
+      ]
+    },
+    "worksheetUrl": "worksheets/EP130/",
+    "videoUrl": "https://www.youtube.com/watch?v=e4XOsqAIwXA"
   }
 ]
