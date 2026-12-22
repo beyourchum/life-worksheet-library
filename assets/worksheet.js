@@ -94,6 +94,11 @@
   });
   const controls = [...worksheet.querySelectorAll("input, textarea")];
   const promptBindings = {
+    EP129: [
+      [".focus-meaning", "#ep129-focus-why"], ["[name=ep129-dimension]"],
+      [".dimension-question"], ["[data-prompt-label]"],
+      ["[name=ep129-focus]:not(#ep129-focus-6)", "#ep129-focus-q"]
+    ],
     EP1: [["#ep1-core-feeling"], ["#ep1-specific-feeling"], ["#ep1-event"], ["#ep1-thought"]],
     EP2: [
       ["#ep2-w1-context"],
