@@ -187,6 +187,10 @@
       ["[name=ep124-next-choice]", "#ep124-next-other"],
       ["#ep124-next"]
     ],
+    EP128: [
+      ["#ep128-event"], ["[name=ep128-conditions]"],
+      ["[name=ep128-ready]"], ["[name=ep128-focus]"]
+    ],
     EP127: [
       ["#ep127-occasion"],
       ["#ep127-shared-context"],
