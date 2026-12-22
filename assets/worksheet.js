@@ -126,6 +126,15 @@
       ["#ep10-step"], ["#ep10-start-time"], ["#ep10-place"],
       ["#ep10-done"], ["#ep10-fallback"], ["#ep10-review-time"]
     ],
+    EP9: [
+      ["#ep9-w1-time", "#ep9-w1-observed", "#ep9-w1-said"],
+      ["#ep9-w1-inference"],
+      ["#ep9-w2-fact", "#ep9-w2-guess", "#ep9-w2-unknown"],
+      ["[name=ep9-w2-direction]", "#ep9-w2-clue"],
+      ["#ep9-w3-action", "#ep9-w3-response", "#ep9-w3-impact"],
+      ["#ep9-w3-adjust", "#ep9-w3-control"],
+      ["#ep9-w4-question", "#ep9-w4-method", "#ep9-w4-opening", "#ep9-w4-boundary", "#ep9-w4-support", "#ep9-w4-area", "#ep9-w4-step", "#ep9-w4-done"]
+    ],
     EP11: [["#ep11-topic"], ["[name=ep11-worry]", "#ep11-worry-other"], ["[name=ep11-evidence]"], ["#ep11-acknowledge"], ["#ep11-need"], ["#ep11-plan"], ["#ep11-contact-time"], ["#ep11-contact-content"], ["#ep11-change"], ["#ep11-space"]],
     EP12: [
       ["#ep12-environment"],
