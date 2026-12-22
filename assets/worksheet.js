@@ -118,6 +118,27 @@
       ["#ep6-w3-action", "#ep6-w3-when"],
       ["#ep6-w3-reminder"]
     ],
+    EP8: [
+      ["#ep8-w1-event"],
+      ["#ep8-w1-own-action"],
+      ["#ep8-w1-other-action"],
+      ["#ep8-w1-unknown"],
+      ["[name=ep8-w2-pattern]", "#ep8-w2-pattern-other-text"],
+      ["#ep8-w2-purpose"],
+      ["#ep8-w2-impact"],
+      ["#ep8-w2-adjustment"],
+      ["[name=ep8-w3-response-choice]", "#ep8-w3-response-reason"],
+      ["#ep8-w3-observation"],
+      ["#ep8-w3-feeling"],
+      ["#ep8-w3-need"],
+      ["#ep8-w3-request"],
+      ["#ep8-w4-focus"],
+      ["#ep8-w4-time-or-method"],
+      ["#ep8-w4-own-action"],
+      ["#ep8-w4-partner-option"],
+      ["#ep8-w4-fallback"],
+      ["#ep8-w4-done"]
+    ],
     EP10: [
       ["#ep10-impact"], ["#ep10-action"], ["#ep10-benefit"],
       ["#ep10-cost"], ["#ep10-reason"], ["#ep10-next-response"],
