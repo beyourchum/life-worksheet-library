@@ -841,20 +841,25 @@ p { margin: .6rem 0; }
   line-height: 1.65;
 }
 .closing.no-arrow { grid-template-columns: 1fr; }
-.prompt-quote {
+.prompt-quote, .activity-prompt {
   margin: 1rem 0 0;
   padding: .15rem 0 .15rem 1rem;
   border-left: .35rem solid var(--green);
 }
-.prompt-quote::after {
+.prompt-quote::after, .activity-prompt::after {
   display: block;
   margin-top: .75rem;
   color: var(--muted);
   content: attr(data-prompt-status);
   font-size: .9rem;
 }
-.prompt-quote p { margin: 0 0 1rem; }
-.prompt-quote p:last-child, .prompt-quote ul:last-child { margin-bottom: 0; }
+.prompt-quote p, .activity-prompt p { margin: 0 0 1rem; }
+.prompt-quote p:last-child, .prompt-quote ul:last-child, .activity-prompt p:last-child, .activity-prompt ul:last-child { margin-bottom: 0; }
+[data-answer-from] { overflow-wrap: anywhere; }
+@media print {
+  .worksheet[data-layout-variant~="stacked-hero-accent"] .worksheet-hero h1 { text-wrap: balance; }
+  [data-answer-from] { display: inline-block; min-width: 12em; max-width: 100%; border-bottom: 1px solid currentColor; }
+}
 .prompt-copy-button {
   margin-top: .9rem;
   padding: .45rem .7rem;
@@ -927,7 +932,7 @@ p { margin: .6rem 0; }
     padding: 0;
   }
   .toolbar, .worksheet-use-notice { display: none; }
-  .prompt-copy-button, .prompt-quote::after { display: none; }
+  .prompt-copy-button, .prompt-quote::after, .activity-prompt::after { display: none; }
   .worksheet {
     max-width: none;
     margin: 0;
@@ -1105,7 +1110,7 @@ p { margin: .6rem 0; }
     margin-top: 2mm;
     padding: 1mm 0;
   }
-  .prompt-quote {
+  .prompt-quote, .activity-prompt {
     margin-top: 2mm;
     padding: .5mm 0 .5mm 3mm;
     border-left-width: 1mm;

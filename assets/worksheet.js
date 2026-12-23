@@ -567,6 +567,7 @@
     EP93: [["#ep93-reading-topic"], ["#ep93-discovery"], ["#ep93-ask-name"], ["#ep93-ask-person"], ["#ep93-ask-skill"], ["#ep93-help-skill", "#ep93-help-person"]],
     EP94: [["[id^=ep94-work-]", "[id^=ep94-money-]", "[id^=ep94-time-]"], ["[id^=ep94-work-]", "[id^=ep94-money-]", "[id^=ep94-time-]"], ["[id$=-backup]"], ["[id$=-finish]", "[id$=-start]", "[id$=-reserve]", "[id$=-limit]", "[id$=-total]", "[id$=-depart]"]],
     EP95: [["#ep95-age"], ["[name=ep95-habit]", "[name=ep95-willing]"], ["#ep95-next-sport"], ["[id^=ep95-hard-]"]],
+    EP97: [["#ep97-task"], ["[name=ep97-method]"], ["#ep97-cue"], ["#ep97-materials"], ["#ep97-cue"], ["#ep97-start"], { manual: "The obstacle is only known after trying the plan." }, ["#ep97-task"]],
     EP96: [["#ep96-example", "[id^=ep96-place-]"], ["#ep96-friend-words"], ["[id^=ep96-response-feel-]"], ["[id^=ep96-care-]"], ["#ep96-frequency-time", "#ep96-frequency-count", "#ep96-topic-limit"], ["#ep96-worry"], ["#ep96-next-action"]],
     EP99: [["#ep99-ranking"], ["#ep99-job-current", "#ep99-job-a", "#ep99-job-b", "#ep99-job-c"]],
     EP81: [["[id^=ep81-emotion-]", "#ep81-intensity"], ["#ep81-time", "#ep81-place", "#ep81-doing", "#ep81-people", "#ep81-before", "#ep81-trigger", "#ep81-process"], ["#ep81-action", "#ep81-result"], ["[id^=ep81-others-]", "[id^=ep81-self-]", "[id^=ep81-body-]", "[name=ep81-result]"], ["[name=ep81-source]"], ["#ep81-reminder-event", "#ep81-reminder-feeling", "#ep81-reminder-meaning", "#ep81-next"]],
@@ -756,6 +757,11 @@
       });
   };
   const updateAutoSummaries = () => {
+    worksheet.querySelectorAll("[data-answer-from]").forEach((slot) => {
+      const source = worksheet.querySelector(slot.dataset.answerFrom);
+      slot.dataset.empty ??= slot.textContent;
+      slot.textContent = source && answerFor(source) || slot.dataset.empty;
+    });
     worksheet.querySelectorAll("[data-auto-summary]").forEach((summary) => {
       const entries = (summary.dataset.sources || "").split(",").map((source) => {
         const separator = source.indexOf("|");
@@ -774,7 +780,7 @@
     if (!promptTemplates.has(root)) promptTemplates.set(root, { html: root.innerHTML, text: root.innerText.trim() });
     return promptTemplates.get(root);
   };
-  const promptRoots = [...worksheet.querySelectorAll('[data-prompt-text]')];
+  const promptRoots = [...worksheet.querySelectorAll('[data-prompt-text], [data-activity-text]')];
   const placeholderCount = (root) => (templateFor(root).text.match(/【[^】]+】/g) || []).length;
   const bindingsForPrompt = (root) => {
     const offset = promptRoots.slice(0, promptRoots.indexOf(root)).reduce((total, prompt) => total + placeholderCount(prompt), 0);
@@ -839,7 +845,7 @@
     });
   };
   const copyPrompt = async (button) => {
-    const root = button.closest(".prompt-quote")?.querySelector("[data-prompt-text]");
+    const root = button.closest(".prompt-quote, .activity-prompt")?.querySelector("[data-prompt-text], [data-activity-text]");
     const prompt = root ? promptState(root).text : "";
     if (!prompt) return;
     try {
@@ -943,7 +949,7 @@
     control.addEventListener("input", () => { updateScoreSums(); save(); updatePrompt(); updateAutoSummaries(); });
   });
   document.querySelector("[data-print]").addEventListener("click", () => window.print());
-  document.querySelectorAll("[data-prompt-copy]").forEach((button) => {
+  document.querySelectorAll("[data-prompt-copy], [data-activity-copy]").forEach((button) => {
     button.addEventListener("click", () => { copyPrompt(button); });
   });
   document.getElementById("clear-draft").addEventListener("click", () => {
