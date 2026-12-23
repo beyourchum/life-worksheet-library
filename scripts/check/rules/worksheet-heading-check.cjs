@@ -1,13 +1,17 @@
 const numberedHeadingPattern = /^(?:(?:\d+|[A-Za-z]|[一二三四五六七八九十百零〇兩]+)[.．、]|[（(](?:\d+|[A-Za-z]|[一二三四五六七八九十百零〇兩]+)[）)])\s*/;
 
-function headingText(html) {
+function displayHeading(html) {
   const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
   return String(html || '').replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '')
     .replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi, (entity, code) => {
       if (!code.startsWith('#')) return entities[code.toLowerCase()];
       const point = /^#x/i.test(code) ? parseInt(code.slice(2), 16) : Number(code.slice(1));
       return point > 0 && point <= 0x10ffff && !(point >= 0xd800 && point <= 0xdfff) ? String.fromCodePoint(point) : entity;
-    }).replace(/\s+/g, '');
+    }).replace(/\s+/g, ' ').trim();
+}
+
+function headingText(html) {
+  return displayHeading(html).replace(/\s+/g, '');
 }
 
 function markdownTitleIssues(markdown, title, ep) {
@@ -22,16 +26,12 @@ function markdownTitleIssues(markdown, title, ep) {
 
 function numberedHtmlHeadings(html) {
   return [...html.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1\s*>/gi)]
-    .map((match) => match[2]
-      .replace(/<!--[^]*?-->/g, '')
-      .replace(/<span\b[^>]*\bclass\s*=\s*["'][^"']*\bsection-number\b[^"']*["'][^>]*>[^]*?<\/span\s*>/gi, '')
-      .replace(/<[^>]*>/g, '')
-      .replace(/&#(x[\da-f]+|\d+);/gi, (_, code) => {
-        const point = code[0].toLowerCase() === 'x' ? parseInt(code.slice(1), 16) : Number(code);
-        return point <= 0x10ffff ? String.fromCodePoint(point) : _;
-      })
-      .replace(/&nbsp;/gi, ' ').trim())
-    .filter((text) => numberedHeadingPattern.test(text));
+    .flatMap((match) => {
+      const text = displayHeading(match[2].replace(/<span\b[^>]*\bclass\s*=\s*["'][^"']*\bsection-number\b[^"']*["'][^>]*>[^]*?<\/span\s*>/gi, ''));
+      // 活動序號須獨立呈現。保留「第一招」、時間長度及題目內的步驟。
+      const activityPrefix = /^(?:0\d(?:\s|[：:])|第[一二三四五六七八九十百零〇兩\d]+(?:步|部分)\s*[：:])/;
+      return numberedHeadingPattern.test(text) || (match[1] === '2' && activityPrefix.test(text)) ? [text] : [];
+    });
 }
 
 function numberedMarkdownHeadings(markdown) {
@@ -40,4 +40,4 @@ function numberedMarkdownHeadings(markdown) {
     .filter((text) => numberedHeadingPattern.test(text));
 }
 
-module.exports = { headingText, markdownTitleIssues, numberedHeadingPattern, numberedHtmlHeadings, numberedMarkdownHeadings };
+module.exports = { displayHeading, headingText, markdownTitleIssues, numberedHeadingPattern, numberedHtmlHeadings, numberedMarkdownHeadings };

@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { videoRequirement, youtubeId } = require('../check/rules/video-policy.cjs');
-const { headingText, numberedHtmlHeadings } = require('../check/rules/worksheet-heading-check.cjs');
+const { displayHeading, headingText, numberedHtmlHeadings } = require('../check/rules/worksheet-heading-check.cjs');
 const { promptMarkupIssues } = require('../check/rules/prompt-markup-check.cjs');
 const { controlMarkupIssues } = require('../check/rules/control-markup-check.cjs');
 const { experiencePromptIssues, sourceExperiencePromptIssues } = require('../check/rules/experience-prompt-check.cjs');
@@ -29,8 +29,10 @@ function validateSource(source, catalogItem, variants, videoExceptions = []) {
   if (source.version !== 1) errors.push('version 必須是 1');
   if (source.ep !== catalogItem.ep) errors.push('ep 與 catalog/worksheets.json 不一致');
   for (const key of ['kicker', 'titleHtml', 'question']) if (!String(source.hero?.[key] || '').trim()) errors.push(`hero.${key} 不可空白`);
-  if (headingText(source.hero?.titleHtml) !== String(catalogItem.title || '').replace(/\s+/g, ''))
-    errors.push('hero.titleHtml 文字與 catalog/worksheets.json 的 title 不一致；請同步學習單主標，影片原名保留在 videoTitle 與頁尾');
+  if (displayHeading(source.hero?.titleHtml) !== catalogItem.title)
+    errors.push('hero.titleHtml 文字與 catalog/worksheets.json 的 title 不一致，請核對主標及中英文間距');
+  if (catalogItem.category && headingText(source.hero?.kicker) === headingText(catalogItem.category))
+    errors.push('hero.kicker 不可重複頁首分類，請改用本集練習主題');
   if (/<(?!\/?em\b)[^>]+>/i.test(source.hero?.titleHtml || '') || /<em\b[^>]*\s(?:style|on\w+)\s*=/i.test(source.hero?.titleHtml || ''))
     errors.push('hero.titleHtml 只允許使用無屬性的 <em> 強調標記');
   if (!Array.isArray(source.pages) || !source.pages.length) errors.push('pages 至少需要一頁');

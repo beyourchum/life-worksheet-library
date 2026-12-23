@@ -3,7 +3,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const vm = require('node:vm');
 const { createHash } = require('node:crypto');
-const { headingText, markdownTitleIssues, numberedHtmlHeadings, numberedMarkdownHeadings } = require('./rules/worksheet-heading-check.cjs');
+const { displayHeading, headingText, markdownTitleIssues, numberedHtmlHeadings, numberedMarkdownHeadings } = require('./rules/worksheet-heading-check.cjs');
 const { promptMarkupIssues } = require('./rules/prompt-markup-check.cjs');
 const { controlMarkupIssues } = require('./rules/control-markup-check.cjs');
 const { experiencePromptIssues } = require('./rules/experience-prompt-check.cjs');
@@ -244,9 +244,11 @@ for (const item of items) {
     check(/(?:<!--\s*final-reminder\s*-->\s*(?:>\s*\S|\r?\n)|^## 結尾\s+\S)/m.test(md), `${item.ep}: 修訂稿缺少結尾`);
   }
   const documentTitles = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/gi)];
-  check(documentTitles.length === 1 && headingText(documentTitles[0][1]) === headingText(`${item.ep}｜${item.title}`), `${item.ep}: 頁面標題與索引不一致`);
+  check(documentTitles.length === 1 && displayHeading(documentTitles[0][1]) === `${item.ep}｜${item.title}`, `${item.ep}: 頁面標題與索引不一致`);
   const mainTitles = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1\s*>/gi)];
-  check(mainTitles.length === 1 && headingText(mainTitles[0][1]) === String(item.title).replace(/\s+/g, ''), `${item.ep}: 學習單須有唯一 h1 且主標與索引一致`);
+  check(mainTitles.length === 1 && displayHeading(mainTitles[0][1]) === item.title, `${item.ep}: 學習單須有唯一 h1 且主標與索引一致（含中英文間距）`);
+  const kicker = html.match(/<p\b[^>]*\bclass=["'][^"']*\bhero-kicker\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/i);
+  check(kicker && headingText(kicker[1]) !== headingText(item.category), `${item.ep}: 主題小字不可缺少或重複頁首分類`);
   check(html.includes(`data-worksheet-id="${item.ep}"`), `${item.ep}: 暫存識別碼不一致`);
   const pageCategories = [...html.matchAll(/<header class="page-meta"><strong>[^<]+<\/strong><span>([^<]+)<\/span>/g)].map((m) => m[1]);
   check(pageCategories.length > 0 && pageCategories.every((x) => x === item.category), `${item.ep}: 頁面分類與索引不一致`);

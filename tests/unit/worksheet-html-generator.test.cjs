@@ -45,6 +45,10 @@ for (const addition of [
 ]) assert.throws(() => renderWorksheet({ ...source, ...addition }, item, ['wide-other-input']), /EP1[\s\S]*套用 textReplacements／contentSyncHtml 後欄位樣式錯誤[\s\S]*容器樣式/);
 assert(html.includes('<title>EP1｜測試學習單</title>'));
 assert.throws(() => renderWorksheet({ ...source, hero: { ...source.hero, titleHtml: '舊主標' } }, item, ['wide-other-input']), /hero.titleHtml 文字與 catalog/);
+assert.throws(() => renderWorksheet({ ...source, hero: { ...source.hero, kicker: '測試 分類' } }, item, ['wide-other-input']), /hero.kicker 不可重複/);
+const aiItem = { ...item, title: '測試 AI 提問' };
+assert.throws(() => renderWorksheet({ ...source, hero: { ...source.hero, titleHtml: '測試<em>AI 提問</em>' } }, aiItem, ['wide-other-input']), /中英文間距/);
+assert.doesNotThrow(() => renderWorksheet({ ...source, hero: { ...source.hero, titleHtml: '測試 <em>AI 提問</em>' } }, aiItem, ['wide-other-input']));
 const escapedTitle = renderWorksheet({ ...source, hero: { ...source.hero, titleHtml: '測試<em> &amp; &#x63d0;醒</em>' } }, { ...item, title: '測試 & 提醒' }, ['wide-other-input']);
 assert(escapedTitle.includes('<title>EP1｜測試 &amp; 提醒</title>'));
 assert(html.includes('data-layout-variant="wide-other-input"'));

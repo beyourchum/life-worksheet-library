@@ -22,4 +22,8 @@ assert.deepEqual(numberedHtmlHeadings('<h2><span class="section-number">01</span
 assert.deepEqual(numberedMarkdownHeadings('## **一、整理情境**'), ['一、整理情境']);
 assert.deepEqual(numberedHtmlHeadings('<div class="section-heading"><span class="section-number">01</span><h2>整理情境</h2></div><p>每週一、兩次</p><h3>一個可以嘗試的方法</h3>'), []);
 assert.deepEqual(numberedHtmlHeadings("<h2><span class='section-number'>01</span>整理情境</h2><h3>選一個</h3>"), []);
+assert.deepEqual(numberedHtmlHeadings('<span class="section-number">05</span><h2>05 留下一步</h2>'), ['05 留下一步']);
+assert.deepEqual(numberedHtmlHeadings('<h2 class="section-heading">02&nbsp;整理情境</h2>'), ['02 整理情境']);
+assert.deepEqual(numberedHtmlHeadings('<h2>第一步：認識感受</h2><h2>第二部分：整理情境</h2>'), ['第一步：認識感受', '第二部分：整理情境']);
+assert.deepEqual(numberedHtmlHeadings('<h2>第一招——放在固定位置</h2><h2>10 分鐘的練習（續）</h2><h3>第一步：準備物品</h3>'), []);
 assert.deepEqual(numberedMarkdownHeadings('## 01 整理情境\n\n### 一個可以嘗試的方法\n\n每週一、兩次'), []);
