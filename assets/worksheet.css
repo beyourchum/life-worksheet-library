@@ -899,7 +899,10 @@ p { margin: .6rem 0; }
   .worksheet { width: 100%; }
   .page { min-height: 0; margin: 0; padding: 1.4rem 1rem 4rem; box-shadow: none; }
   .page-meta { grid-template-columns: auto 1fr auto; gap: .45rem; font-size: .68rem; }
-  .worksheet-hero h1 { font-size: clamp(2.2rem, 13vw, 4.5rem); }
+  .worksheet-hero h1 {
+    font-size: clamp(2.2rem, 13vw, 4.5rem);
+    text-wrap: balance;
+  }
   .worksheet[data-layout-variant~="stacked-mobile-accent"] .worksheet-hero h1 em { display: block; }
   .section-heading { flex-wrap: wrap; }
   .choices,

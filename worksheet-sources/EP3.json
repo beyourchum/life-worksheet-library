@@ -4,13 +4,14 @@
   "videoTitle": "碩哥也有愛情煩惱│大學生的戀愛追求必修課（上）",
   "hero": {
     "kicker": "戀愛初期的互動",
-    "titleHtml": "想談戀愛卻不知從何開始？戀愛新手的<em>舒適起步與互動</em>課",
+    "titleHtml": "想談戀愛卻不知從何開始？戀愛新手的<em>舒適起步與互動課</em>",
     "question": "想靠近有好感的人卻不知道怎麼開口時，怎麼從共同情境開始互動、讀懂回應，並安排尊重彼此的下一步？"
   },
   "layoutVariants": [
     "stable-hero-title",
     "wide-other-input",
-    "compact-ai-prompts"
+    "compact-ai-prompts",
+    "stacked-mobile-accent"
   ],
   "useComponents": true,
   "pages": [

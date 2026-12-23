@@ -44,6 +44,7 @@ require('../../tests/unit/control-markup-check.test.cjs');
 require('../../tests/unit/publish-files.test.cjs');
 require('../../tests/unit/scoped-static.test.cjs');
 require('../../tests/unit/worksheet-heading-check.test.cjs');
+require('../../tests/unit/worksheet-copy-check.test.cjs');
 require('../../tests/unit/prompt-markup-check.test.cjs');
 require('../../tests/unit/experience-prompt-check.test.cjs');
 require('../../tests/unit/scoped-fonts.test.cjs');
@@ -220,6 +221,8 @@ for (const item of items) {
   }
   const correctedFile = `content/${item.ep}/${item.ep}_corrected.md`;
   const numberedHtml = numberedHtmlHeadings(html);
+  for (const issue of require('./rules/worksheet-copy-check.cjs').worksheetCopyIssues(html))
+    check(false, `${item.ep}: ${issue}`);
   check(numberedHtml.length === 0, `${item.ep}: 標題不應加數字或字母編號（含中文序數）：${numberedHtml.join('、')}；請修正有效來源，保留獨立 section-number 區塊編號後重新產生 HTML`);
   if (process.env.GITHUB_ACTIONS !== 'true') {
     for (const role of ['source', 'corrected']) {

@@ -4,10 +4,12 @@
   "videoTitle": "我不是靠意志力撐下來的｜心理韌性與人生的42公里│碩說說什麼#52│20250521",
   "hero": {
     "kicker": "心理韌性不等於只靠意志力撐住",
-    "titleHtml": "我怎麼撐過來的？把<em>心理韌性</em>用在今天",
+    "titleHtml": "我怎麼撐過來的？<em>把心理韌性</em>用在今天",
     "question": "當我又想放棄時，還能怎麼往前一步？"
   },
-  "layoutVariants": [],
+  "layoutVariants": [
+    "stacked-mobile-accent"
+  ],
   "useComponents": false,
   "pages": [
     {

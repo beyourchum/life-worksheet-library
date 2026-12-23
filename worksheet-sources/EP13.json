@@ -9,7 +9,8 @@
   },
   "layoutVariants": [
     "stable-hero-title",
-    "compact-ai-prompts"
+    "compact-ai-prompts",
+    "stacked-mobile-accent"
   ],
   "fallbackGlyphs": [
     "溝",

@@ -1,5 +1,6 @@
 {
   "pageSize": 12,
+  "mobileHeadingWidths": [320, 375, 390, 414],
   "searchDebounceMs": 180,
   "capacityTestEntries": 150,
   "choices": {

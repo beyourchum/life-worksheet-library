@@ -4,11 +4,12 @@
   "videoTitle": "震驚！新必修學分？│新一代大學生都在做什麼",
   "hero": {
     "kicker": "大學生活中的取捨",
-    "titleHtml": "大學生都在做什麼？把<em>時間、錢和關係</em>過成自己的版本",
+    "titleHtml": "大學生都在做什麼？<em>把時間、錢和關係</em>過成自己的版本",
     "question": "當大學生活同時有課業、工作、手機、消費和交友，我怎麼辨認自己正在投入什麼，再選一個不必靠硬撐也做得到的小調整？"
   },
   "layoutVariants": [
-    "stable-hero-title"
+    "stable-hero-title",
+    "stacked-mobile-accent"
   ],
   "useComponents": true,
   "pages": [

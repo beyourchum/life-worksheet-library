@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { start } = require('./server.cjs');
 const { controlLayoutIssues } = require('./rules/control-layout-check.cjs');
+const { mobileHeadingIssues, answerPlaceholderIssues } = require('./rules/mobile-heading-check.cjs');
 const { runReported } = require('./report.cjs');
 const { validateEndingPolicy, worksheetEndingResults } = require('./rules/final-reminder-check.cjs');
 const root = path.resolve(__dirname, '../..');
@@ -109,6 +110,11 @@ runReported(reportFile, { target: args.includes('--built') ? 'built' : 'source',
     ({ server, base, snapshotUnchanged, snapshotHash } = await start(browserTarget,{snapshot:args.includes('--built')}));
     browser = await chromium.launch({ headless: true, ...(process.env.BROWSER_CHANNEL ? { channel: process.env.BROWSER_CHANNEL } : {}) });
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+    await record('手機主標孤字與欄內提示負向測試', async () => {
+      const fixture = await browser.newPage();
+      try { await require('../../tests/browser/mobile-heading-check.test.cjs').testMobileHeading(fixture); }
+      finally { await fixture.close(); }
+    }, ['*']);
     await record('表格內部溢出、重疊與 EP49 填答回歸', async () => {
       const fixture = await browser.newPage();
       try { await require('../../tests/browser/table-layout-check.test.cjs').testTableLayout(fixture, base); }
@@ -414,6 +420,8 @@ runReported(reportFile, { target: args.includes('--built') ? 'built' : 'source',
         await page.evaluate(() => scrollTo(0, 0));
         assert.deepEqual(await require('./rules/table-layout-check.cjs').tableLayoutIssues(page), [], `${item.ep}: 表格內部排版`);
         await page.screenshot({ path: path.join(output, item.ep + '-desktop.png'), fullPage: true });
+        assert.deepEqual(await answerPlaceholderIssues(page), [], `${item.ep}: 作答提示須置於欄外`);
+        assert.deepEqual(await mobileHeadingIssues(page, policy.mobileHeadingWidths), [], `${item.ep}: 手機主標換行`);
         await page.setViewportSize({ width: 390, height: 844 });
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
         assert.deepEqual(await worksheetStyleRules.choiceLayoutIssues(page, policy.choices.maxCompactCharacters), [], `${item.ep}: 手機短選項須為單欄`);

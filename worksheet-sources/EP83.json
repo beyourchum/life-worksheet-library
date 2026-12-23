@@ -7,7 +7,9 @@
     "titleHtml": "寫出我的<em>過節說明書</em>",
     "question": "面對節日安排時，我可以怎麼說出自己的期待，也讓對方比較容易準備？"
   },
-  "layoutVariants": [],
+  "layoutVariants": [
+    "stacked-mobile-accent"
+  ],
   "useComponents": false,
   "pages": [
     {

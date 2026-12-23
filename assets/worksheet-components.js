@@ -278,8 +278,12 @@
         const group = label.closest('.choices');
         const answer = document.createElement('div');
         answer.className = 'answer-field ep85-uncertain-answer';
-        answer.innerHTML = '<label for="ep85-judgment-note">我還不能判斷，因為我還需要知道：</label><textarea id="ep85-judgment-note" rows="3" placeholder="例如：我需要知道這筆花費是否在預算內，以及有沒有替代方案。"></textarea>';
-        group.after(answer);
+        answer.innerHTML = '<label for="ep85-judgment-note">我還不能判斷，因為我還需要知道：</label><textarea id="ep85-judgment-note" rows="3" aria-describedby="ep85-judgment-note-hint"></textarea>';
+        const hint = document.createElement('p');
+        hint.id = 'ep85-judgment-note-hint';
+        hint.className = 'example-note';
+        hint.textContent = '例如：我需要知道這筆花費是否在預算內，以及有沒有替代方案。';
+        group.after(answer, hint);
       }
     }
     const replacements = new Map([['瑣事', '小事'], ['懶惰', '不勤快'], ['挫折', '受打擊'], ['廢物', '沒用的東西'], ['薄弱', '不夠堅定']]);

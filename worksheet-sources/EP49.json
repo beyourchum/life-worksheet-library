@@ -9,7 +9,8 @@
   },
   "layoutVariants": [
     "stable-hero-title",
-    "stacked-comparison-options"
+    "stacked-comparison-options",
+    "stacked-mobile-accent"
   ],
   "useComponents": true,
   "pages": [
