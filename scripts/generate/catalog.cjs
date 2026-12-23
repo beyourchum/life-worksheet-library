@@ -9,7 +9,7 @@ function outputs() {
     pageSize: policy.pageSize,
     searchDebounceMs: policy.searchDebounceMs,
     categories: read('catalog/categories.json'),
-    items: items.map(({ ep, title, summary, category, videoUrl, worksheetUrl, articleUrl }) => ({ ep, title, summary, category, videoUrl, worksheetUrl, articleUrl })),
+    items: items.map(({ ep, title, summary, category, videoUrl, worksheetUrl, articleUrl, guide }) => ({ ep, title, summary, category, videoUrl, worksheetUrl, articleUrl, guide })),
   };
   const files = {
     'data/catalog.json': catalog,

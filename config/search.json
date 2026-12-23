@@ -7,6 +7,11 @@
     "strongSingleMinimumLength": 2,
     "strongSingleMinimumScore": 120
   },
+  "queryPhrases": [
+    ["想太多", "反覆想太多", "往最壞的地方想", "腦袋停不下來"],
+    ["不敢拒絕", "怎麼拒絕別人", "不好意思拒絕", "不想答應"],
+    ["借錢", "借款"]
+  ],
   "synonymGroups": [
     ["工作", "職場", "上班"],
     ["辭職", "離職", "換工作"],

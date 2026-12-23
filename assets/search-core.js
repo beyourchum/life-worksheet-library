@@ -43,6 +43,14 @@
   }
 
   function getQueryGroups(query, config) {
+    const text = normalizeText(query);
+    const phrase = config.queryPhrases?.find(group => group.some(term => text.includes(term)));
+    if (phrase) {
+      const term = phrase.find(word => text.includes(word));
+      const rest = text.replace(term, '').replace(/容易|總是|怎麼辦/g, ' ');
+      return [{ token: phrase[0], terms: phrase, required: true }, ...tokenizeQuery(rest, config.ignoredQueryWords)
+        .map(token => ({ token, terms: expandToken(token, config.synonymGroups) }))];
+    }
     return tokenizeQuery(query, config.ignoredQueryWords)
       .map((token) => ({ token, terms: expandToken(token, config.synonymGroups) }));
   }
@@ -60,8 +68,16 @@
     const highlightTerms = new Set();
     const searchEntries = Object.entries(item.searchTerms || {});
 
+    const guide = item.guide;
+    const labels = guide ? [guide.question, guide.detail, ...guide.help, ...Object.keys(guide.topics), ...Object.values(guide.topics)] : [];
+    if (guide && normalizeText(guide.question) === normalizeText(query)) score += weights.exactTitle * 10;
     for (const group of queryGroups) {
       let groupMatched = false;
+      if (labels.some(label => includesAny(label, group.terms))) {
+        score += weights.category;
+        reasons.add('生活問題');
+        groupMatched = true;
+      }
       if (includesAny(item.title, group.terms)) { score += weights.title; reasons.add('標題'); groupMatched = true; }
       if (includesAny(item.summary, group.terms)) { score += weights.summary; reasons.add('摘要'); groupMatched = true; }
       if (includesAny(item.category, group.terms)) { score += weights.category; groupMatched = true; }
@@ -92,7 +108,9 @@
   function searchWorksheets(worksheets, query, selectedCategory, config) {
     const queryGroups = getQueryGroups(query, config);
     const hasQuery = Boolean(normalizeText(query));
+    const episode = /^ep\d+$/.test(normalizeText(query)) ? normalizeText(query) : null;
     const candidates = worksheets
+      .filter(item => !episode || normalizeText(item.ep) === episode)
       .filter((item) => !selectedCategory || item.category === selectedCategory)
       .map((item, originalIndex) => evaluateItem(item, query, queryGroups, originalIndex, config));
     let matchMode = 'all';
@@ -109,6 +127,7 @@
       const strongSingleMinimumLength = relatedMatch.strongSingleMinimumLength ?? 2;
       const strongSingleMinimumScore = relatedMatch.strongSingleMinimumScore ?? Number.POSITIVE_INFINITY;
       const relatedMatches = candidates.filter((match) => {
+        if (queryGroups[0].required && !match.matchedGroups.includes(queryGroups[0].token)) return false;
         const coverage = match.matchedGroups.length / queryGroups.length;
         const meetsCoverageThreshold = match.matchedGroups.length >= minimumGroups
           && coverage >= minimumCoverage

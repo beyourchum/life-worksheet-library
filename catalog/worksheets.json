@@ -44,7 +44,20 @@
       ]
     },
     "worksheetUrl": "worksheets/EP129/",
-    "videoUrl": "https://www.youtube.com/watch?v=zSDoMxnPAtU"
+    "videoUrl": "https://www.youtube.com/watch?v=zSDoMxnPAtU",
+    "guide": {
+      "question": "AI 說我適合某種工作，我怎麼知道它說得準不準？",
+      "detail": "職涯與能力",
+      "help": [
+        "判斷與選擇",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "工作": "不知道自己適合什麼工作",
+        "社會與資訊": "想用",
+        "自我": "不知道自己適合什麼、想過什麼生活"
+      }
+    }
   },
   {
     "ep": "EP9",
@@ -90,7 +103,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP9/",
-    "videoUrl": "https://www.youtube.com/watch?v=5SpObjY-lsE"
+    "videoUrl": "https://www.youtube.com/watch?v=5SpObjY-lsE",
+    "guide": {
+      "question": "我們以前明明很好，怎麼會走到分手這一步？",
+      "detail": "分手與失落",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "感情": "面對分手，總想弄懂發生了什麼"
+      }
+    }
   },
   {
     "ep": "EP6",
@@ -136,7 +159,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP6/",
-    "videoUrl": "https://www.youtube.com/watch?v=aEqNZHB_AdM"
+    "videoUrl": "https://www.youtube.com/watch?v=aEqNZHB_AdM",
+    "guide": {
+      "question": "實習時主管很兇，我有問題也不敢問怎麼辦？",
+      "detail": "實習適應",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "工作": "快去實習了，怕自己應付不來",
+        "人際關係": "有話說不出口，不知道怎麼求助"
+      }
+    }
   },
   {
     "ep": "EP7",
@@ -184,7 +218,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP7/",
-    "videoUrl": "https://www.youtube.com/watch?v=zKuUceIkj1Y"
+    "videoUrl": "https://www.youtube.com/watch?v=zKuUceIkj1Y",
+    "guide": {
+      "question": "在一起久了沒那麼心動，感情就變淡了嗎？",
+      "detail": "關係變淡",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "感情": "在一起久了，感覺越來越遠"
+      }
+    }
   },
   {
     "ep": "EP124",
@@ -225,7 +270,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP124/",
-    "videoUrl": "https://www.youtube.com/watch?v=lEpDV-dQ03U"
+    "videoUrl": "https://www.youtube.com/watch?v=lEpDV-dQ03U",
+    "guide": {
+      "question": "網紅一分手，為什麼我就忍不住想查出誰對誰錯？",
+      "detail": "群體與歸屬",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "社會與資訊": "不知不覺跟著大家追話題",
+        "感情": "面對分手，總想弄懂發生了什麼"
+      }
+    }
   },
   {
     "ep": "EP125",
@@ -265,7 +321,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP125/",
-    "videoUrl": "https://www.youtube.com/watch?v=fOR7nbeEEeY"
+    "videoUrl": "https://www.youtube.com/watch?v=fOR7nbeEEeY",
+    "guide": {
+      "question": "買小東西想半天，碰到人生大事卻一直拖，怎麼決定才好？",
+      "detail": "選擇困難",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔",
+        "金錢": "這筆錢到底值不值得花"
+      }
+    }
   },
   {
     "ep": "EP123",
@@ -303,7 +371,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP123/",
-    "videoUrl": "https://www.youtube.com/watch?v=_HfpFUqQvvk"
+    "videoUrl": "https://www.youtube.com/watch?v=_HfpFUqQvvk",
+    "guide": {
+      "question": "事情都還沒發生，我就一直往最壞的地方想，怎麼辦？",
+      "detail": "反覆想太多",
+      "help": [
+        "安定情緒",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "情緒": "腦袋停不下來，一直想"
+      }
+    }
   },
   {
     "ep": "EP126",
@@ -341,7 +420,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP126/",
-    "videoUrl": "https://www.youtube.com/watch?v=Gg1ModNOLn0"
+    "videoUrl": "https://www.youtube.com/watch?v=Gg1ModNOLn0",
+    "guide": {
+      "question": "難得有空卻不知道玩什麼，怎麼找到真的喜歡的休閒活動？",
+      "detail": "休閒安排",
+      "help": [
+        "釐清需求",
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "休息和運動怎麼安排才適合我",
+        "自我": "不知道自己適合什麼、想過什麼生活"
+      }
+    }
   },
   {
     "ep": "EP122",
@@ -379,7 +470,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP122/",
-    "videoUrl": "https://www.youtube.com/watch?v=GknSRfSCPls"
+    "videoUrl": "https://www.youtube.com/watch?v=GknSRfSCPls",
+    "guide": {
+      "question": "一有空就拿起手機，除了滑螢幕我還能做什麼？",
+      "detail": "手機停不下來",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "一分心就停不下來",
+        "社會與資訊": "滑手機停不下來，心情也受影響"
+      }
+    }
   },
   {
     "ep": "EP121",
@@ -425,7 +528,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP121/",
-    "videoUrl": "https://www.youtube.com/watch?v=jiF8pgT89Ek"
+    "videoUrl": "https://www.youtube.com/watch?v=jiF8pgT89Ek",
+    "guide": {
+      "question": "室友每天都吵到我睡不著，怎麼說才不會鬧僵？",
+      "detail": "生活摩擦",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "意見不合，越講越僵",
+        "生活習慣": "睡不好，白天沒精神"
+      }
+    }
   },
   {
     "ep": "EP108",
@@ -465,7 +579,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/BtuuWPziT0s?si=kbpi_EMfrNlFUjUJ",
-    "worksheetUrl": "worksheets/EP108/"
+    "worksheetUrl": "worksheets/EP108/",
+    "guide": {
+      "question": "喜歡同一個偶像，為什麼老粉和新粉還會吵架？",
+      "detail": "群體與歸屬",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "社會與資訊": "不知不覺跟著大家追話題",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP14",
@@ -512,7 +637,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP14/",
-    "videoUrl": "https://www.youtube.com/watch?v=NB3aMGuNkeE"
+    "videoUrl": "https://www.youtube.com/watch?v=NB3aMGuNkeE",
+    "guide": {
+      "question": "我怎麼在爆氣前發現自己快撐不住了？",
+      "detail": "情緒快失控",
+      "help": [
+        "整理感受與想法",
+        "安定情緒"
+      ],
+      "topics": {
+        "情緒": "快氣炸了，怕自己衝動"
+      }
+    }
   },
   {
     "ep": "EP13",
@@ -560,7 +696,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP13/",
-    "videoUrl": "https://www.youtube.com/watch?v=8nBxtrcfoqM"
+    "videoUrl": "https://www.youtube.com/watch?v=8nBxtrcfoqM",
+    "guide": {
+      "question": "有些話當面說不出口，可以怎麼先跟 AI 練習？",
+      "detail": "開不了口",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "有話說不出口，不知道怎麼求助",
+        "社會與資訊": "想用"
+      }
+    }
   },
   {
     "ep": "EP15",
@@ -608,7 +755,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP15/",
-    "videoUrl": "https://www.youtube.com/watch?v=T8rD4efpk94"
+    "videoUrl": "https://www.youtube.com/watch?v=T8rD4efpk94",
+    "guide": {
+      "question": "上課想提出不同意見，怎麼說才不會像在嗆人？",
+      "detail": "意見不合",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "學習": "上課有疑問或不同意見，不敢說",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP16",
@@ -656,7 +814,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP16/",
-    "videoUrl": "https://www.youtube.com/watch?v=YdYVmmzSaMc"
+    "videoUrl": "https://www.youtube.com/watch?v=YdYVmmzSaMc",
+    "guide": {
+      "question": "每次分組都只剩我一個人，怎麼辦？",
+      "detail": "分組與合作",
+      "help": [
+        "找到下一步",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "學習": "分組找不到人，合作也不順",
+        "人際關係": "找組員、談分工都不順"
+      }
+    }
   },
   {
     "ep": "EP17",
@@ -704,7 +874,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP17/",
-    "videoUrl": "https://www.youtube.com/watch?v=y5jiRdYVnOI"
+    "videoUrl": "https://www.youtube.com/watch?v=y5jiRdYVnOI",
+    "guide": {
+      "question": "組員都不做事，我要怎麼跟大家重新談分工？",
+      "detail": "分組與合作",
+      "help": [
+        "練習怎麼說",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "分組找不到人，合作也不順",
+        "人際關係": "找組員、談分工都不順"
+      }
+    }
   },
   {
     "ep": "EP18",
@@ -752,7 +934,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP18/",
-    "videoUrl": "https://www.youtube.com/watch?v=10UcQgUfZiQ"
+    "videoUrl": "https://www.youtube.com/watch?v=10UcQgUfZiQ",
+    "guide": {
+      "question": "想請學長姐幫忙，又怕打擾人，怎麼開口？",
+      "detail": "不知道怎麼求助",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "學習": "上課有疑問或不同意見，不敢說",
+        "人際關係": "有話說不出口，不知道怎麼求助"
+      }
+    }
   },
   {
     "ep": "EP19",
@@ -800,7 +993,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP19/",
-    "videoUrl": "https://www.youtube.com/watch?v=2ON7gYm4s54"
+    "videoUrl": "https://www.youtube.com/watch?v=2ON7gYm4s54",
+    "guide": {
+      "question": "一次考砸就覺得自己不適合念大學，怎麼辦？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "安定情緒",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "學習": "怕考差、報告出錯或做得不夠好",
+        "情緒": "老是比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP22",
@@ -848,7 +1053,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP22/",
-    "videoUrl": "https://www.youtube.com/watch?v=oGMYE-yIRwI"
+    "videoUrl": "https://www.youtube.com/watch?v=oGMYE-yIRwI",
+    "guide": {
+      "question": "一碰到不會的事就覺得自己沒天分，怎麼辦？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "整理感受與想法",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "總在比較，覺得自己不夠好",
+        "學習": "怕考差、報告出錯或做得不夠好"
+      }
+    }
   },
   {
     "ep": "EP31",
@@ -895,7 +1112,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP31/",
-    "videoUrl": "https://www.youtube.com/watch?v=iZjTMaItC1M"
+    "videoUrl": "https://www.youtube.com/watch?v=iZjTMaItC1M",
+    "guide": {
+      "question": "明明讀過了，為什麼考試時就是想不起來？",
+      "detail": "複習與記憶",
+      "help": [
+        "了解原因",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "讀了記不住，練了沒進步"
+      }
+    }
   },
   {
     "ep": "EP33",
@@ -943,7 +1171,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP33/",
-    "videoUrl": "https://www.youtube.com/watch?v=kkJL3245MYA&pp=0gcJCbIJAYcqIYzv"
+    "videoUrl": "https://www.youtube.com/watch?v=kkJL3245MYA&pp=0gcJCbIJAYcqIYzv",
+    "guide": {
+      "question": "大家的大學生活都好精彩，我也得跟著做那些事嗎？",
+      "detail": "比較與期待",
+      "help": [
+        "釐清需求",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "學習": "對科系和大學生活沒方向",
+        "自我": "總在比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP34",
@@ -991,7 +1231,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP34/",
-    "videoUrl": "https://www.youtube.com/watch?v=_7oWxYXEZvA"
+    "videoUrl": "https://www.youtube.com/watch?v=_7oWxYXEZvA",
+    "guide": {
+      "question": "睡前怎麼複習，隔天比較記得住？",
+      "detail": "複習與記憶",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "讀了記不住，練了沒進步",
+        "生活習慣": "睡不好，白天沒精神"
+      }
+    }
   },
   {
     "ep": "EP42",
@@ -1038,7 +1290,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP42/",
-    "videoUrl": "https://www.youtube.com/watch?v=ubAjqCbI58w"
+    "videoUrl": "https://www.youtube.com/watch?v=ubAjqCbI58w",
+    "guide": {
+      "question": "面試自我介紹只有一分鐘，怎麼讓人記住我？",
+      "detail": "面試與履歷",
+      "help": [
+        "練習怎麼說",
+        "找到下一步"
+      ],
+      "topics": {
+        "工作": "履歷和面試，不知道怎麼準備",
+        "學習": "要實習或畢業了，還沒準備好"
+      }
+    }
   },
   {
     "ep": "EP41",
@@ -1085,7 +1349,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP41/",
-    "videoUrl": "https://www.youtube.com/watch?v=rIiQv7i4wVI"
+    "videoUrl": "https://www.youtube.com/watch?v=rIiQv7i4wVI",
+    "guide": {
+      "question": "每天都說明天再做，今天怎麼讓自己動起來？",
+      "detail": "拖延與啟動",
+      "help": [
+        "找到下一步",
+        "改變習慣"
+      ],
+      "topics": {
+        "生活習慣": "想做卻一直拖"
+      }
+    }
   },
   {
     "ep": "EP44",
@@ -1130,7 +1405,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP44/",
-    "videoUrl": "https://www.youtube.com/watch?v=f2NAFJQ1SPs"
+    "videoUrl": "https://www.youtube.com/watch?v=f2NAFJQ1SPs",
+    "guide": {
+      "question": "同一件事，為什麼我今天和昨天會做出不同決定？",
+      "detail": "判斷受干擾",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP45",
@@ -1178,7 +1464,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP45/",
-    "videoUrl": "https://www.youtube.com/watch?v=vXnzXz28JDA"
+    "videoUrl": "https://www.youtube.com/watch?v=vXnzXz28JDA",
+    "guide": {
+      "question": "除了拿文憑，大學還能累積什麼讓我以後有更多選擇？",
+      "detail": "升學與生涯方向",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "對科系和大學生活沒方向",
+        "工作": "不知道自己適合什麼工作"
+      }
+    }
   },
   {
     "ep": "EP46",
@@ -1224,7 +1521,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP46/",
-    "videoUrl": "https://www.youtube.com/watch?v=ARP9wgVPGsc"
+    "videoUrl": "https://www.youtube.com/watch?v=ARP9wgVPGsc",
+    "guide": {
+      "question": "坐到書桌前還是提不起勁，怎麼進入讀書狀態？",
+      "detail": "拖延與啟動",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "想讀書卻坐不住",
+        "生活習慣": "想做卻一直拖"
+      }
+    }
   },
   {
     "ep": "EP47",
@@ -1270,7 +1579,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP47/",
-    "videoUrl": "https://www.youtube.com/watch?v=47ycSaj9f9k"
+    "videoUrl": "https://www.youtube.com/watch?v=47ycSaj9f9k",
+    "guide": {
+      "question": "意見不同時，怎麼談才能不傷感情又不委屈自己？",
+      "detail": "意見不合",
+      "help": [
+        "練習怎麼說",
+        "釐清需求"
+      ],
+      "topics": {
+        "人際關係": "意見不合，越講越僵",
+        "家庭": "跟家人意見不同，一談就吵"
+      }
+    }
   },
   {
     "ep": "EP48",
@@ -1317,7 +1638,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP48/",
-    "videoUrl": "https://www.youtube.com/watch?v=CkxkeVIthvE"
+    "videoUrl": "https://www.youtube.com/watch?v=CkxkeVIthvE",
+    "guide": {
+      "question": "事情又多又雜，我該怎麼拆出今天能做的第一步？",
+      "detail": "任務太多",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "事情太多，計畫跟不上變化",
+        "工作": "工作太多，不知道先做什麼"
+      }
+    }
   },
   {
     "ep": "EP49",
@@ -1366,7 +1698,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP49/",
-    "videoUrl": "https://www.youtube.com/watch?v=YmATPa7JoM8"
+    "videoUrl": "https://www.youtube.com/watch?v=YmATPa7JoM8",
+    "guide": {
+      "question": "同一件事讓我又氣又難過，要怎麼說清楚？",
+      "detail": "感受說不清",
+      "help": [
+        "練習怎麼說",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "情緒": "心裡很亂，說不出什麼感覺",
+        "人際關係": "有話說不出口，不知道怎麼求助"
+      }
+    }
   },
   {
     "ep": "EP52",
@@ -1414,7 +1758,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP52/",
-    "videoUrl": "https://www.youtube.com/watch?v=IojC6-qksyg"
+    "videoUrl": "https://www.youtube.com/watch?v=IojC6-qksyg",
+    "guide": {
+      "question": "上次那麼難我都撐過來了，這次能用上哪些經驗？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "整理感受與想法",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "遇到挫折，不知道怎麼再試",
+        "情緒": "壓力太大，快撐不住了"
+      }
+    }
   },
   {
     "ep": "EP53",
@@ -1460,7 +1816,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP53/",
-    "videoUrl": "https://www.youtube.com/watch?v=i3LE5df_dsA"
+    "videoUrl": "https://www.youtube.com/watch?v=i3LE5df_dsA",
+    "guide": {
+      "question": "出門老是忘東忘西，有什麼辦法不用一直提醒自己？",
+      "detail": "忘東忘西",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "生活很亂，東西和花費管不好"
+      }
+    }
   },
   {
     "ep": "EP54",
@@ -1506,7 +1873,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP54/",
-    "videoUrl": "https://www.youtube.com/watch?v=4-rM1ChuZfI"
+    "videoUrl": "https://www.youtube.com/watch?v=4-rM1ChuZfI",
+    "guide": {
+      "question": "有心事只想跟 AI 說，這樣會讓我更孤單嗎？",
+      "detail": "孤單與支持",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "情緒": "覺得孤單，不知道能找誰",
+        "社會與資訊": "想用"
+      }
+    }
   },
   {
     "ep": "EP55",
@@ -1552,7 +1931,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP55/",
-    "videoUrl": "https://youtu.be/1d36BrDdFm8?feature=shared"
+    "videoUrl": "https://youtu.be/1d36BrDdFm8?feature=shared",
+    "guide": {
+      "question": "為什麼一聊到男女平等，大家就吵起來？",
+      "detail": "意見不合",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "社會與資訊": "遇到爭議，不知道該不該回應",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP67",
@@ -1598,7 +1988,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP67/",
-    "videoUrl": "https://youtu.be/z6oR7sEun9w?feature=shared"
+    "videoUrl": "https://youtu.be/z6oR7sEun9w?feature=shared",
+    "guide": {
+      "question": "朋友那麼多，為什麼需要人陪時卻不知道找誰？",
+      "detail": "孤單與支持",
+      "help": [
+        "釐清需求",
+        "找到下一步"
+      ],
+      "topics": {
+        "人際關係": "想認識人，卻不知道怎麼聊",
+        "情緒": "覺得孤單，不知道能找誰"
+      }
+    }
   },
   {
     "ep": "EP68",
@@ -1644,7 +2046,20 @@
       ]
     },
     "worksheetUrl": "worksheets/EP68/",
-    "videoUrl": "https://youtu.be/kNHoH4UDk6c?feature=shared"
+    "videoUrl": "https://youtu.be/kNHoH4UDk6c?feature=shared",
+    "guide": {
+      "question": "每次都說「都可以」，我是真的隨和，還是怕別人不高興？",
+      "detail": "委屈與界線",
+      "help": [
+        "整理感受與想法",
+        "釐清需求"
+      ],
+      "topics": {
+        "人際關係": "不想答應，又怕得罪人",
+        "自我": "不確定自己的界線在哪裡",
+        "家庭": "家人替我決定，我總說都可以"
+      }
+    }
   },
   {
     "ep": "EP69",
@@ -1690,7 +2105,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP69/",
-    "videoUrl": "https://youtu.be/kSNhYZgH4Tw?si=qvVhm3z0dZTD9sP3"
+    "videoUrl": "https://youtu.be/kSNhYZgH4Tw?si=qvVhm3z0dZTD9sP3",
+    "guide": {
+      "question": "一句話在腦中反覆重播，我怎麼讓自己停一下？",
+      "detail": "反覆想太多",
+      "help": [
+        "安定情緒"
+      ],
+      "topics": {
+        "情緒": "腦袋停不下來，一直想"
+      }
+    }
   },
   {
     "ep": "EP66",
@@ -1736,7 +2161,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP66/",
-    "videoUrl": "https://youtu.be/xZaQiUrsxp0?feature=shared"
+    "videoUrl": "https://youtu.be/xZaQiUrsxp0?feature=shared",
+    "guide": {
+      "question": "學費都繳了，有哪些學校資源我還沒用到？",
+      "detail": "校園資源",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "不知道怎麼善用學習資源"
+      }
+    }
   },
   {
     "ep": "EP65",
@@ -1782,7 +2217,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP65/",
-    "videoUrl": "https://youtu.be/U86bU8la3jc?feature=shared"
+    "videoUrl": "https://youtu.be/U86bU8la3jc?feature=shared",
+    "guide": {
+      "question": "為什麼每次滑完社群，心情都變得更煩躁？",
+      "detail": "社群與情緒",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "社會與資訊": "滑手機停不下來，心情也受影響",
+        "情緒": "快氣炸了，怕自己衝動"
+      }
+    }
   },
   {
     "ep": "EP73",
@@ -1827,7 +2274,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP73/",
-    "videoUrl": "https://youtu.be/rsPjhfCQomM?si=IEeN4hf8_23utbFE"
+    "videoUrl": "https://youtu.be/rsPjhfCQomM?si=IEeN4hf8_23utbFE",
+    "guide": {
+      "question": "在捷運上看到有人違規，我該不該上前制止？",
+      "detail": "公共衝突",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "遇到爭議，不知道該不該回應",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP72",
@@ -1873,7 +2331,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP72/",
-    "videoUrl": "https://youtu.be/LjP-TJ65qVI?si=U_5drXg60MDrZNCO"
+    "videoUrl": "https://youtu.be/LjP-TJ65qVI?si=U_5drXg60MDrZNCO",
+    "guide": {
+      "question": "他每次都說不會做，最後全變成我的事，怎麼辦？",
+      "detail": "分組與合作",
+      "help": [
+        "練習怎麼說",
+        "找到下一步"
+      ],
+      "topics": {
+        "人際關係": "找組員、談分工都不順",
+        "工作": "分工和要求沒說清楚"
+      }
+    }
   },
   {
     "ep": "EP71",
@@ -1916,7 +2386,19 @@
       ]
     },
     "videoUrl": "https://youtu.be/yDzqDV3UIow?si=eH4ZDe-gWHIjXu0Z",
-    "worksheetUrl": "worksheets/EP71/"
+    "worksheetUrl": "worksheets/EP71/",
+    "guide": {
+      "question": "毫無預警被分手，是我哪裡不夠好嗎？",
+      "detail": "分手與失落",
+      "help": [
+        "了解原因",
+        "安定情緒"
+      ],
+      "topics": {
+        "感情": "面對分手，總想弄懂發生了什麼",
+        "情緒": "面對分手或告別，心裡放不下"
+      }
+    }
   },
   {
     "ep": "EP76",
@@ -1961,7 +2443,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP76/",
-    "videoUrl": "https://www.youtube.com/watch?v=J-hD84Chgo4&si=LPEhHVDfo_Sise2r"
+    "videoUrl": "https://www.youtube.com/watch?v=J-hD84Chgo4&si=LPEhHVDfo_Sise2r",
+    "guide": {
+      "question": "看到網路上有人說錯話，我有必要回應嗎？",
+      "detail": "網路發言",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "遇到爭議，不知道該不該回應",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP74",
@@ -2000,7 +2493,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP74/",
-    "videoUrl": "https://youtu.be/23Kj91oJoYc?si=dsX5z03nFIs7mJS6"
+    "videoUrl": "https://youtu.be/23Kj91oJoYc?si=dsX5z03nFIs7mJS6",
+    "guide": {
+      "question": "對方一說我很自私，我就不敢拒絕，怎麼辦？",
+      "detail": "委屈與界線",
+      "help": [
+        "練習怎麼說",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "人際關係": "不想答應，又怕得罪人",
+        "情緒": "別人的情緒讓我好累"
+      }
+    }
   },
   {
     "ep": "EP75",
@@ -2043,7 +2548,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP75/",
-    "videoUrl": "https://youtu.be/u1XYMT-27_4?si=EjxLUfp9utwv5D3S"
+    "videoUrl": "https://youtu.be/u1XYMT-27_4?si=EjxLUfp9utwv5D3S",
+    "guide": {
+      "question": "我才剛開始講道理，對方就聽不下去，怎麼談下去？",
+      "detail": "意見不合",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "意見不合，越講越僵",
+        "家庭": "跟家人意見不同，一談就吵"
+      }
+    }
   },
   {
     "ep": "EP84",
@@ -2086,7 +2602,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP84/",
-    "videoUrl": "https://youtu.be/qfSFM0zmA0k?si=Am8bXANoP-jL46li"
+    "videoUrl": "https://youtu.be/qfSFM0zmA0k?si=Am8bXANoP-jL46li",
+    "guide": {
+      "question": "收藏了一堆教學卻從來沒用過，我該從哪一個開始？",
+      "detail": "資訊太多",
+      "help": [
+        "找到下一步",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "學習": "不知道怎麼善用學習資源",
+        "社會與資訊": "資訊太多，不知道該信誰"
+      }
+    }
   },
   {
     "ep": "EP85",
@@ -2130,7 +2658,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP85/",
-    "videoUrl": "https://youtu.be/MhnN8h1BthU?si=rZ3LOmXa7HdHH1q3"
+    "videoUrl": "https://youtu.be/MhnN8h1BthU?si=rZ3LOmXa7HdHH1q3",
+    "guide": {
+      "question": "只是想買好一點的東西，就算拜金嗎？",
+      "detail": "消費與評價",
+      "help": [
+        "整理感受與想法",
+        "釐清需求"
+      ],
+      "topics": {
+        "金錢": "想對自己好，又怕被說亂花錢",
+        "人際關係": "不想答應，又怕得罪人"
+      }
+    }
   },
   {
     "ep": "EP86",
@@ -2173,7 +2713,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP86/",
-    "videoUrl": "https://youtu.be/kIrSfBDUq6A?si=XQIkyWax_jHrGvqQ"
+    "videoUrl": "https://youtu.be/kIrSfBDUq6A?si=XQIkyWax_jHrGvqQ",
+    "guide": {
+      "question": "東西多到不知道從哪裡整理，又捨不得丟怎麼辦？",
+      "detail": "物品整理",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "生活很亂，東西和花費管不好"
+      }
+    }
   },
   {
     "ep": "EP87",
@@ -2211,7 +2761,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP87/",
-    "videoUrl": "https://youtu.be/OZJ00jQCuRk?si=KBcFH1wMoa4vrL27"
+    "videoUrl": "https://youtu.be/OZJ00jQCuRk?si=KBcFH1wMoa4vrL27",
+    "guide": {
+      "question": "每年都許一樣的新年願望，今年怎麼選一件真的去做？",
+      "detail": "目標難落實",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "想改變，卻一直踏不出第一步",
+        "生活習慣": "想養成習慣，卻撐不久"
+      }
+    }
   },
   {
     "ep": "EP88",
@@ -2255,7 +2817,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP88/",
-    "videoUrl": "https://www.youtube.com/watch?v=agpi-9fGe-w"
+    "videoUrl": "https://www.youtube.com/watch?v=agpi-9fGe-w",
+    "guide": {
+      "question": "做了決定才發現方向不對，該怎麼修正再試一次？",
+      "detail": "後悔與取捨",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "遇到挫折，不知道怎麼再試"
+      }
+    }
   },
   {
     "ep": "EP89",
@@ -2296,7 +2868,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP89/",
-    "videoUrl": "https://youtu.be/NLpc_4pnO-o?si=H0q3RUDAJ8fJ7G5D"
+    "videoUrl": "https://youtu.be/NLpc_4pnO-o?si=H0q3RUDAJ8fJ7G5D",
+    "guide": {
+      "question": "畢業後不知道要做什麼，現在可以先準備哪一步？",
+      "detail": "升學與生涯方向",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "工作": "不知道自己適合什麼工作",
+        "學習": "要實習或畢業了，還沒準備好"
+      }
+    }
   },
   {
     "ep": "EP101",
@@ -2338,7 +2921,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP101/",
-    "videoUrl": "https://youtu.be/FRWoH-q3dH0?si=RzKmk6gapaq1w0B_"
+    "videoUrl": "https://youtu.be/FRWoH-q3dH0?si=RzKmk6gapaq1w0B_",
+    "guide": {
+      "question": "明明照交代做完了，為什麼主管還是不滿意？",
+      "detail": "合作期待落差",
+      "help": [
+        "了解原因",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "工作": "分工和要求沒說清楚",
+        "人際關係": "找組員、談分工都不順"
+      }
+    }
   },
   {
     "ep": "EP102",
@@ -2380,7 +2975,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP102/",
-    "videoUrl": "https://youtu.be/aECgZ9epROY?si=fGx4Dw87YtnJF-YZ"
+    "videoUrl": "https://youtu.be/aECgZ9epROY?si=fGx4Dw87YtnJF-YZ",
+    "guide": {
+      "question": "測驗說我擅長溝通，我怎麼知道自己真的做得到？",
+      "detail": "職涯與能力",
+      "help": [
+        "整理感受與想法",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "不知道自己適合什麼、想過什麼生活",
+        "工作": "不知道自己適合什麼工作"
+      }
+    }
   },
   {
     "ep": "EP103",
@@ -2423,7 +3030,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP103/",
-    "videoUrl": "https://youtu.be/UawRf5Uucgw?si=aAXDo3zyXPGbl6r8"
+    "videoUrl": "https://youtu.be/UawRf5Uucgw?si=aAXDo3zyXPGbl6r8",
+    "guide": {
+      "question": "餐廳評價有人捧有人罵，到底該信誰？",
+      "detail": "資訊可信度",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "資訊太多，不知道該信誰",
+        "金錢": "看到優惠或評價，不知道能不能信"
+      }
+    }
   },
   {
     "ep": "EP104",
@@ -2467,7 +3085,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP104/",
-    "videoUrl": "https://youtu.be/xGGD6BNW2hA?si=IObm6HDIiubgccVm"
+    "videoUrl": "https://youtu.be/xGGD6BNW2hA?si=IObm6HDIiubgccVm",
+    "guide": {
+      "question": "明明沒買什麼大東西，為什麼每到月底就沒錢？",
+      "detail": "消費習慣",
+      "help": [
+        "整理感受與想法",
+        "改變習慣"
+      ],
+      "topics": {
+        "金錢": "不知道錢花到哪裡了",
+        "生活習慣": "生活很亂，東西和花費管不好"
+      }
+    }
   },
   {
     "ep": "EP105",
@@ -2511,7 +3141,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP105/",
-    "videoUrl": "https://www.youtube.com/watch?v=Yidgm4LnoEY"
+    "videoUrl": "https://www.youtube.com/watch?v=Yidgm4LnoEY",
+    "guide": {
+      "question": "沒實習、沒得獎，履歷上還能寫什麼？",
+      "detail": "面試與履歷",
+      "help": [
+        "找到下一步",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "工作": "履歷和面試，不知道怎麼準備",
+        "學習": "要實習或畢業了，還沒準備好"
+      }
+    }
   },
   {
     "ep": "EP106",
@@ -2554,7 +3196,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP106/",
-    "videoUrl": "https://youtu.be/ntZInkCZySo?si=ksmvg-y0BNHRVeSM"
+    "videoUrl": "https://youtu.be/ntZInkCZySo?si=ksmvg-y0BNHRVeSM",
+    "guide": {
+      "question": "我以為他應該知道要做什麼，怎麼講他才聽得懂？",
+      "detail": "合作期待落差",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "找組員、談分工都不順",
+        "工作": "分工和要求沒說清楚"
+      }
+    }
   },
   {
     "ep": "EP60",
@@ -2600,7 +3253,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP60/",
-    "videoUrl": "https://youtu.be/PB_Rmnc8cHw?feature=shared"
+    "videoUrl": "https://youtu.be/PB_Rmnc8cHw?feature=shared",
+    "guide": {
+      "question": "每天都有說自己做了什麼，為什麼還是像在報備？",
+      "detail": "關心沒傳達",
+      "help": [
+        "了解原因",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "感情": "在一起久了，感覺越來越遠",
+        "人際關係": "想關心對方，卻不知道怎麼做"
+      }
+    }
   },
   {
     "ep": "EP61",
@@ -2645,7 +3310,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP61/",
-    "videoUrl": "https://youtu.be/FiVTH6t5jsY"
+    "videoUrl": "https://youtu.be/FiVTH6t5jsY",
+    "guide": {
+      "question": "大家都在笑，我怎麼知道這個玩笑有沒有傷到人？",
+      "detail": "玩笑與冒犯",
+      "help": [
+        "整理感受與想法",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "人際關係": "開玩笑怕踩到別人的底線",
+        "社會與資訊": "開玩笑卻被說冒犯別人"
+      }
+    }
   },
   {
     "ep": "EP62",
@@ -2686,7 +3363,19 @@
       ]
     },
     "videoUrl": "https://youtu.be/9_XzyXYqed4?feature=shared",
-    "worksheetUrl": "worksheets/EP62/"
+    "worksheetUrl": "worksheets/EP62/",
+    "guide": {
+      "question": "領這份薪水，我該為工作拚到什麼程度？",
+      "detail": "付出與回報",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "工作": "工作很累，付出卻沒回報",
+        "金錢": "薪水不高，擔心未來"
+      }
+    }
   },
   {
     "ep": "EP63",
@@ -2732,7 +3421,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP63/",
-    "videoUrl": "https://youtu.be/ufoyCdWIQe0?feature=shared"
+    "videoUrl": "https://youtu.be/ufoyCdWIQe0?feature=shared",
+    "guide": {
+      "question": "看到別人年收百萬，我怎麼知道自己離財務目標有多遠？",
+      "detail": "財務壓力",
+      "help": [
+        "整理感受與想法",
+        "找到下一步"
+      ],
+      "topics": {
+        "金錢": "薪水不高，擔心未來",
+        "情緒": "壓力太大，快撐不住了"
+      }
+    }
   },
   {
     "ep": "EP64",
@@ -2778,7 +3479,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP64/",
-    "videoUrl": "https://youtu.be/7ifxG56s1wQ?feature=shared"
+    "videoUrl": "https://youtu.be/7ifxG56s1wQ?feature=shared",
+    "guide": {
+      "question": "上班每天都很痛苦，怎麼分辨是還在適應，還是工作環境有問題？",
+      "detail": "工作壓力",
+      "help": [
+        "判斷與選擇",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "工作": "工作很累，付出卻沒回報",
+        "情緒": "壓力太大，快撐不住了"
+      }
+    }
   },
   {
     "ep": "EP107",
@@ -2818,7 +3531,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/nvDc6ywQgpg?si=ApZU6RZLZqB8Vsbj",
-    "worksheetUrl": "worksheets/EP107/"
+    "worksheetUrl": "worksheets/EP107/",
+    "guide": {
+      "question": "平常根本不看球，為什麼世足賽一來我就想熬夜追？",
+      "detail": "群體與歸屬",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "社會與資訊": "不知不覺跟著大家追話題",
+        "生活習慣": "休息和運動怎麼安排才適合我"
+      }
+    }
   },
   {
     "ep": "EP109",
@@ -2857,7 +3581,19 @@
       ]
     },
     "videoUrl": "https://youtu.be/HvmJ2ltFLPk?si=Ft_RbCaYzAJnP_pZ",
-    "worksheetUrl": "worksheets/EP109/"
+    "worksheetUrl": "worksheets/EP109/",
+    "guide": {
+      "question": "明明準備了很久還是輸了，我要怎麼準備下一次？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "找到下一步",
+        "安定情緒"
+      ],
+      "topics": {
+        "自我": "遇到挫折，不知道怎麼再試",
+        "情緒": "老是比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP110",
@@ -2896,7 +3632,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/-c6nbFC2sQE?si=YUUV2VTJomLVqm_J",
-    "worksheetUrl": "worksheets/EP110/"
+    "worksheetUrl": "worksheets/EP110/",
+    "guide": {
+      "question": "看比賽看得熱血沸騰，怎麼換自己運動就懶得動？",
+      "detail": "運動與體力",
+      "help": [
+        "找到下一步",
+        "改變習慣"
+      ],
+      "topics": {
+        "生活習慣": "想養成習慣，卻撐不久"
+      }
+    }
   },
   {
     "ep": "EP111",
@@ -2936,7 +3683,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/LuiCEaCrir8?si=eXmYY6i9cvVy7M-f",
-    "worksheetUrl": "worksheets/EP111/"
+    "worksheetUrl": "worksheets/EP111/",
+    "guide": {
+      "question": "為什麼打遊戲輸了想再來，現實中失敗一次就想放棄？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "自我": "遇到挫折，不知道怎麼再試",
+        "生活習慣": "想養成習慣，卻撐不久"
+      }
+    }
   },
   {
     "ep": "EP112",
@@ -2976,7 +3734,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/qWUPvIYqq00?si=I7U5HgV8cLIN4vgB",
-    "worksheetUrl": "worksheets/EP112/"
+    "worksheetUrl": "worksheets/EP112/",
+    "guide": {
+      "question": "花大錢買課程讓自己進步，怎麼知道值不值得？",
+      "detail": "消費取捨",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "金錢": "這筆錢到底值不值得花",
+        "學習": "不知道怎麼善用學習資源"
+      }
+    }
   },
   {
     "ep": "EP113",
@@ -3017,7 +3786,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/FBr1ZntLVng?si=BwAsls09q8QFBhuc",
-    "worksheetUrl": "worksheets/EP113/"
+    "worksheetUrl": "worksheets/EP113/",
+    "guide": {
+      "question": "遇到難題想去算命，我該把結果當成決定的依據嗎？",
+      "detail": "資訊可信度",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "資訊太多，不知道該信誰",
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP114",
@@ -3058,7 +3838,19 @@
       ]
     },
     "videoUrl": "https://youtu.be/ZZIwDcAnJLI?si=Js_hFDSKvwMbX3Jj",
-    "worksheetUrl": "worksheets/EP114/"
+    "worksheetUrl": "worksheets/EP114/",
+    "guide": {
+      "question": "想買就買才算對自己好嗎？",
+      "detail": "消費取捨",
+      "help": [
+        "釐清需求",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "金錢": "想對自己好，又怕被說亂花錢",
+        "自我": "不清楚自己的感受和需要"
+      }
+    }
   },
   {
     "ep": "EP115",
@@ -3099,7 +3891,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/ppyjaCUr3lc?si=ZzczI_DAVg0qWeo6",
-    "worksheetUrl": "worksheets/EP115/"
+    "worksheetUrl": "worksheets/EP115/",
+    "guide": {
+      "question": "網路上說的 ADHD 特徵我中了好多項，這就代表我有嗎？",
+      "detail": "資訊可信度",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "資訊太多，不知道該信誰",
+        "自我": "不清楚自己的感受和需要"
+      }
+    }
   },
   {
     "ep": "EP116",
@@ -3141,7 +3944,18 @@
       ]
     },
     "videoUrl": "https://youtu.be/nPx47D5R8lk?si=LotJUVGD9KDv8_B6",
-    "worksheetUrl": "worksheets/EP116/"
+    "worksheetUrl": "worksheets/EP116/",
+    "guide": {
+      "question": "大家都能用 AI 了，為什麼有些人還是很難翻身？",
+      "detail": "資源與機會",
+      "help": [
+        "了解原因"
+      ],
+      "topics": {
+        "社會與資訊": "規則和機會真的公平嗎",
+        "工作": "工作很累，付出卻沒回報"
+      }
+    }
   },
   {
     "ep": "EP117",
@@ -3182,7 +3996,19 @@
       ]
     },
     "videoUrl": "https://youtu.be/wyMzJG9dPNA?si=gytXB_2o8VPmL0Zq",
-    "worksheetUrl": "worksheets/EP117/"
+    "worksheetUrl": "worksheets/EP117/",
+    "guide": {
+      "question": "我覺得規定不合理，提出反對時也要負起哪些責任？",
+      "detail": "規則與責任",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "社會與資訊": "規則和機會真的公平嗎",
+        "學習": "上課有疑問或不同意見，不敢說"
+      }
+    }
   },
   {
     "ep": "EP91",
@@ -3201,6 +4027,17 @@
       "concepts": [
         "了解系所帶給自己的知識"
       ]
+    },
+    "guide": {
+      "question": "月薪只有三萬，那些成功人士的建議我用得上嗎？",
+      "detail": "付出與回報",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "金錢": "薪水不高，擔心未來",
+        "工作": "工作很累，付出卻沒回報"
+      }
     }
   },
   {
@@ -3241,6 +4078,18 @@
         "重複練習",
         "放鬆"
       ]
+    },
+    "guide": {
+      "question": "同樣的壓力，為什麼有人更有幹勁，我卻快撐不住？",
+      "detail": "緊張與壓力",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "情緒": "壓力太大，快撐不住了",
+        "自我": "遇到挫折，不知道怎麼再試"
+      }
     }
   },
   {
@@ -3260,6 +4109,17 @@
       "concepts": [
         "有效社交"
       ]
+    },
+    "guide": {
+      "question": "除了互相按讚，我怎麼找到能一起學習、互相幫忙的人？",
+      "detail": "互助與連結",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "人際關係": "想認識人，卻不知道怎麼聊",
+        "學習": "分組找不到人，合作也不順"
+      }
     }
   },
   {
@@ -3301,6 +4161,16 @@
         "佈局型",
         "緩衝時間"
       ]
+    },
+    "guide": {
+      "question": "如果原本的計畫行不通，我能先替自己留什麼退路？",
+      "detail": "風險與變數",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "事情太多，計畫跟不上變化"
+      }
     }
   },
   {
@@ -3320,6 +4190,17 @@
       "concepts": [
         "運動習慣"
       ]
+    },
+    "guide": {
+      "question": "為什麼有些人運動完很清醒，我卻只想睡？",
+      "detail": "運動與體力",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "生活習慣": "休息和運動怎麼安排才適合我"
+      }
     }
   },
   {
@@ -3357,6 +4238,18 @@
         "驕傲",
         "人際界線"
       ]
+    },
+    "guide": {
+      "question": "朋友一直說「我就爛」，我安慰到好累，還能怎麼回？",
+      "detail": "傾聽與陪伴",
+      "help": [
+        "練習怎麼說",
+        "釐清需求"
+      ],
+      "topics": {
+        "人際關係": "想關心對方，卻不知道怎麼做",
+        "情緒": "別人的情緒讓我好累"
+      }
     }
   },
   {
@@ -3376,6 +4269,18 @@
       "concepts": [
         "釐清現階段自己在工作方面最強烈的需求"
       ]
+    },
+    "guide": {
+      "question": "想找適合的工作，我最在乎的條件到底是什麼？",
+      "detail": "職涯與能力",
+      "help": [
+        "釐清需求",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "工作": "不知道自己適合什麼工作",
+        "自我": "不知道自己適合什麼、想過什麼生活"
+      }
     }
   },
   {
@@ -3416,6 +4321,18 @@
         "生活負擔",
         "行動整理"
       ]
+    },
+    "guide": {
+      "question": "待辦清單永遠做不完，哪些事其實可以不做？",
+      "detail": "任務太多",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "生活習慣": "事情太多，計畫跟不上變化",
+        "工作": "工作太多，不知道先做什麼"
+      }
     }
   },
   {
@@ -3460,6 +4377,18 @@
         "自我對話",
         "微小行動"
       ]
+    },
+    "guide": {
+      "question": "為什麼越罵自己不夠努力，我就越沒力氣做事？",
+      "detail": "挫折與自我懷疑",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "自我": "總在比較，覺得自己不夠好",
+        "情緒": "老是比較，覺得自己不夠好"
+      }
     }
   },
   {
@@ -3501,6 +4430,18 @@
         "心理需求",
         "微行動"
       ]
+    },
+    "guide": {
+      "question": "看到別人有我沒有的好處，心裡很不平衡怎麼辦？",
+      "detail": "比較與期待",
+      "help": [
+        "整理感受與想法",
+        "安定情緒"
+      ],
+      "topics": {
+        "情緒": "老是比較，覺得自己不夠好",
+        "自我": "總在比較，覺得自己不夠好"
+      }
     }
   },
   {
@@ -3541,6 +4482,17 @@
         "誘惑",
         "思考時間"
       ]
+    },
+    "guide": {
+      "question": "網友說有免費的好康，我怎麼判斷能不能信？",
+      "detail": "資訊可信度",
+      "help": [
+        "判斷與選擇"
+      ],
+      "topics": {
+        "社會與資訊": "資訊太多，不知道該信誰",
+        "金錢": "看到優惠或評價，不知道能不能信"
+      }
     }
   },
   {
@@ -3582,6 +4534,18 @@
         "行動後果",
         "情緒來源"
       ]
+    },
+    "guide": {
+      "question": "我的反應怎麼這麼大，這股情緒在提醒我什麼？",
+      "detail": "感受說不清",
+      "help": [
+        "整理感受與想法",
+        "釐清需求"
+      ],
+      "topics": {
+        "情緒": "心裡很亂，說不出什麼感覺",
+        "自我": "不清楚自己的感受和需要"
+      }
     }
   },
   {
@@ -3625,6 +4589,18 @@
         "驚喜",
         "安靜陪伴"
       ]
+    },
+    "guide": {
+      "question": "我很在意過節，另一半卻覺得沒必要，怎麼談？",
+      "detail": "送禮與過節",
+      "help": [
+        "練習怎麼說",
+        "釐清需求"
+      ],
+      "topics": {
+        "感情": "送禮和過節，兩個人期待不同",
+        "人際關係": "想關心對方，卻不知道怎麼做"
+      }
     }
   },
   {
@@ -3665,7 +4641,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP90/",
-    "videoUrl": "https://youtu.be/dwnS_vtJWss?si=S31U4ZHn8ND_97db"
+    "videoUrl": "https://youtu.be/dwnS_vtJWss?si=S31U4ZHn8ND_97db",
+    "guide": {
+      "question": "遇到危險還能那麼冷靜的人，是怎麼判斷風險的？",
+      "detail": "風險與變數",
+      "help": [
+        "了解原因",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP82",
@@ -3707,6 +4694,18 @@
         "社交壓力",
         "消耗品"
       ]
+    },
+    "guide": {
+      "question": "想給對方驚喜，怎麼挑禮物才不會讓人有壓力？",
+      "detail": "送禮與過節",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "人際關係": "想關心對方，卻不知道怎麼做",
+        "感情": "送禮和過節，兩個人期待不同"
+      }
     }
   },
   {
@@ -3745,6 +4744,18 @@
         "前提未定",
         "心理彈性"
       ]
+    },
+    "guide": {
+      "question": "事情還有變數，我一定要等到都確定才能開始嗎？",
+      "detail": "風險與變數",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔",
+        "生活習慣": "事情太多，計畫跟不上變化"
+      }
     }
   },
   {
@@ -3791,6 +4802,18 @@
         "原諒",
         "信任"
       ]
+    },
+    "guide": {
+      "question": "對方明明道歉了，為什麼我聽完反而更生氣？",
+      "detail": "道歉與修復",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "人際關係": "意見不合，越講越僵",
+        "情緒": "快氣炸了，怕自己衝動"
+      }
     }
   },
   {
@@ -3837,7 +4860,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP56/",
-    "videoUrl": "https://youtu.be/QSJgcdEqZI0?feature=shared"
+    "videoUrl": "https://youtu.be/QSJgcdEqZI0?feature=shared",
+    "guide": {
+      "question": "明明睡了很久，為什麼醒來還是很累？",
+      "detail": "睡眠與精神",
+      "help": [
+        "了解原因",
+        "改變習慣"
+      ],
+      "topics": {
+        "生活習慣": "睡不好，白天沒精神"
+      }
+    }
   },
   {
     "ep": "EP57",
@@ -3884,7 +4918,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP57/",
-    "videoUrl": "https://youtu.be/AQ6fI_NdylY?feature=shared"
+    "videoUrl": "https://youtu.be/AQ6fI_NdylY?feature=shared",
+    "guide": {
+      "question": "對自己的身體和性慾有疑問，怎麼開口才不尷尬？",
+      "detail": "身體與親密界線",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "自我": "不確定自己的界線在哪裡",
+        "人際關係": "有話說不出口，不知道怎麼求助"
+      }
+    }
   },
   {
     "ep": "EP58",
@@ -3930,7 +4975,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP58/",
-    "videoUrl": "https://youtu.be/a9ohE4o25QY?feature=shared"
+    "videoUrl": "https://youtu.be/a9ohE4o25QY?feature=shared",
+    "guide": {
+      "question": "每次照鏡子都只看到缺點，怎麼辦？",
+      "detail": "外貌與自信",
+      "help": [
+        "整理感受與想法",
+        "安定情緒"
+      ],
+      "topics": {
+        "自我": "總在比較，覺得自己不夠好",
+        "情緒": "老是比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP59",
@@ -3976,7 +5033,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP59/",
-    "videoUrl": "https://youtu.be/lqeG-OTeXqg?feature=shared"
+    "videoUrl": "https://youtu.be/lqeG-OTeXqg?feature=shared",
+    "guide": {
+      "question": "想跟對方更親密，怎麼確認我們都準備好了？",
+      "detail": "身體與親密界線",
+      "help": [
+        "練習怎麼說",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "感情": "喜歡一個人，怎麼靠近",
+        "自我": "不確定自己的界線在哪裡"
+      }
+    }
   },
   {
     "ep": "EP50",
@@ -4024,7 +5093,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP50/",
-    "videoUrl": "https://www.youtube.com/watch?v=2BFR5Xo5hAw"
+    "videoUrl": "https://www.youtube.com/watch?v=2BFR5Xo5hAw",
+    "guide": {
+      "question": "正在氣頭上很想發文，我要現在就發嗎？",
+      "detail": "網路發言",
+      "help": [
+        "判斷與選擇",
+        "安定情緒"
+      ],
+      "topics": {
+        "社會與資訊": "遇到爭議，不知道該不該回應",
+        "情緒": "快氣炸了，怕自己衝動"
+      }
+    }
   },
   {
     "ep": "EP51",
@@ -4071,7 +5152,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP51/",
-    "videoUrl": "https://www.youtube.com/watch?v=X3Hve0u_nP8"
+    "videoUrl": "https://www.youtube.com/watch?v=X3Hve0u_nP8",
+    "guide": {
+      "question": "碩說說做滿一年，觀眾都問了哪些問題？",
+      "detail": "頻道回顧",
+      "help": [
+        "回顧與探索"
+      ],
+      "topics": {
+        "社會與資訊": "想知道其他觀眾都在問什麼"
+      }
+    }
   },
   {
     "ep": "EP43",
@@ -4119,7 +5210,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP43/",
-    "videoUrl": "https://www.youtube.com/watch?v=A6BqzqKd4EU"
+    "videoUrl": "https://www.youtube.com/watch?v=A6BqzqKd4EU",
+    "guide": {
+      "question": "本來只想看一則貼文，怎麼一滑就過了一小時？",
+      "detail": "手機停不下來",
+      "help": [
+        "了解原因",
+        "改變習慣"
+      ],
+      "topics": {
+        "生活習慣": "一分心就停不下來",
+        "社會與資訊": "滑手機停不下來，心情也受影響"
+      }
+    }
   },
   {
     "ep": "EP40",
@@ -4167,7 +5270,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP40/",
-    "videoUrl": "https://www.youtube.com/watch?v=jl-vEt_R-cI"
+    "videoUrl": "https://www.youtube.com/watch?v=jl-vEt_R-cI",
+    "guide": {
+      "question": "被問到不想回答的私事，怎麼回才不尷尬？",
+      "detail": "委屈與界線",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "不想答應，又怕得罪人",
+        "家庭": "家人問私事，我不想回答"
+      }
+    }
   },
   {
     "ep": "EP4",
@@ -4214,7 +5328,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP4/",
-    "videoUrl": "https://www.youtube.com/watch?v=SD6I_-U6Sks"
+    "videoUrl": "https://www.youtube.com/watch?v=SD6I_-U6Sks",
+    "guide": {
+      "question": "我很愛對方，就得一直委屈自己嗎？",
+      "detail": "委屈與界線",
+      "help": [
+        "釐清需求",
+        "判斷與選擇"
+      ],
+      "topics": {
+        "感情": "總是我在讓，還要繼續嗎",
+        "自我": "不確定自己的界線在哪裡"
+      }
+    }
   },
   {
     "ep": "EP39",
@@ -4261,7 +5387,20 @@
       ]
     },
     "worksheetUrl": "worksheets/EP39/",
-    "videoUrl": "https://www.youtube.com/watch?v=TKAwJqzlTe4"
+    "videoUrl": "https://www.youtube.com/watch?v=TKAwJqzlTe4",
+    "guide": {
+      "question": "我明明很關心他，為什麼他感受不到？",
+      "detail": "關心沒傳達",
+      "help": [
+        "了解原因",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "想關心對方，卻不知道怎麼做",
+        "感情": "在一起久了，感覺越來越遠",
+        "家庭": "明明關心家人，對方卻感受不到"
+      }
+    }
   },
   {
     "ep": "EP38",
@@ -4308,7 +5447,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP38/",
-    "videoUrl": "https://www.youtube.com/watch?v=2bYmjEjHl-k"
+    "videoUrl": "https://www.youtube.com/watch?v=2bYmjEjHl-k",
+    "guide": {
+      "question": "每次養成新習慣都撐不到一週，怎麼辦？",
+      "detail": "習慣難維持",
+      "help": [
+        "改變習慣"
+      ],
+      "topics": {
+        "生活習慣": "想養成習慣，卻撐不久"
+      }
+    }
   },
   {
     "ep": "EP37",
@@ -4356,7 +5505,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP37/",
-    "videoUrl": "https://www.youtube.com/watch?v=hjow91Kmcjk"
+    "videoUrl": "https://www.youtube.com/watch?v=hjow91Kmcjk",
+    "guide": {
+      "question": "生活亂成一團，我可以先從哪件小事開始？",
+      "detail": "任務太多",
+      "help": [
+        "找到下一步",
+        "安定情緒"
+      ],
+      "topics": {
+        "生活習慣": "事情太多，計畫跟不上變化",
+        "情緒": "壓力太大，快撐不住了"
+      }
+    }
   },
   {
     "ep": "EP36",
@@ -4404,7 +5565,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP36/",
-    "videoUrl": "https://www.youtube.com/watch?v=eOms61MevMQ"
+    "videoUrl": "https://www.youtube.com/watch?v=eOms61MevMQ",
+    "guide": {
+      "question": "想試新東西，一定要逼自己跳出舒適圈嗎？",
+      "detail": "嘗試新事物",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "想改變，卻一直踏不出第一步"
+      }
+    }
   },
   {
     "ep": "EP32",
@@ -4450,7 +5621,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP32/",
-    "videoUrl": "https://www.youtube.com/watch?v=X4tEATHKsIU"
+    "videoUrl": "https://www.youtube.com/watch?v=X4tEATHKsIU",
+    "guide": {
+      "question": "練了很久都沒進步，我該怎麼換個練法？",
+      "detail": "練習沒進步",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "讀了記不住，練了沒進步"
+      }
+    }
   },
   {
     "ep": "EP35",
@@ -4497,7 +5679,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP35/",
-    "videoUrl": "https://www.youtube.com/watch?v=LSsshtkTpmY"
+    "videoUrl": "https://www.youtube.com/watch?v=LSsshtkTpmY",
+    "guide": {
+      "question": "讀書讀到一半就分心，怎麼把注意力拉回來？",
+      "detail": "分心與專注",
+      "help": [
+        "改變習慣",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "想讀書卻坐不住",
+        "生活習慣": "一分心就停不下來"
+      }
+    }
   },
   {
     "ep": "EP29",
@@ -4545,7 +5739,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP29/",
-    "videoUrl": "https://www.youtube.com/watch?v=jhz_6EISJ4k"
+    "videoUrl": "https://www.youtube.com/watch?v=jhz_6EISJ4k",
+    "guide": {
+      "question": "已經投入這麼多了，現在放棄會不會太可惜？",
+      "detail": "後悔與取捨",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP30",
@@ -4593,7 +5798,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP30/",
-    "videoUrl": "https://www.youtube.com/watch?v=x7FLILL9NVA"
+    "videoUrl": "https://www.youtube.com/watch?v=x7FLILL9NVA",
+    "guide": {
+      "question": "期末考好幾科一起來，我該怎麼安排複習？",
+      "detail": "複習與記憶",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "讀了記不住，練了沒進步"
+      }
+    }
   },
   {
     "ep": "EP20",
@@ -4640,7 +5855,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP20/",
-    "videoUrl": "https://www.youtube.com/watch?v=tPgmMTXQzAA"
+    "videoUrl": "https://www.youtube.com/watch?v=tPgmMTXQzAA",
+    "guide": {
+      "question": "念了不喜歡的科系，我還能怎麼找方向？",
+      "detail": "升學與生涯方向",
+      "help": [
+        "釐清需求",
+        "找到下一步"
+      ],
+      "topics": {
+        "學習": "對科系和大學生活沒方向",
+        "自我": "不知道自己適合什麼、想過什麼生活"
+      }
+    }
   },
   {
     "ep": "EP23",
@@ -4688,7 +5915,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP23/",
-    "videoUrl": "https://www.youtube.com/watch?v=Fx3CyYLZQkc"
+    "videoUrl": "https://www.youtube.com/watch?v=Fx3CyYLZQkc",
+    "guide": {
+      "question": "做了決定又一直後悔，我怎麼走出來？",
+      "detail": "後悔與取捨",
+      "help": [
+        "安定情緒",
+        "找到下一步"
+      ],
+      "topics": {
+        "情緒": "腦袋停不下來，一直想",
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP21",
@@ -4738,7 +5977,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP21/",
-    "videoUrl": "https://www.youtube.com/watch?v=p8ciFPgpjQI"
+    "videoUrl": "https://www.youtube.com/watch?v=p8ciFPgpjQI",
+    "guide": {
+      "question": "明明沒發生什麼大事，為什麼我每天都好煩？",
+      "detail": "緊張與壓力",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "情緒": "心裡很亂，說不出什麼感覺"
+      }
+    }
   },
   {
     "ep": "EP25",
@@ -4786,7 +6036,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP25/",
-    "videoUrl": "https://www.youtube.com/watch?v=xsVzeYBSjQw"
+    "videoUrl": "https://www.youtube.com/watch?v=xsVzeYBSjQw",
+    "guide": {
+      "question": "明明知道要做，為什麼我總要拖到最後一刻？",
+      "detail": "拖延與啟動",
+      "help": [
+        "了解原因",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "生活習慣": "想做卻一直拖",
+        "自我": "想改變，卻一直踏不出第一步"
+      }
+    }
   },
   {
     "ep": "EP26",
@@ -4834,7 +6096,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP26/",
-    "videoUrl": "https://www.youtube.com/watch?v=BxzTiHvg2W8"
+    "videoUrl": "https://www.youtube.com/watch?v=BxzTiHvg2W8",
+    "guide": {
+      "question": "朋友跟我訴苦時，除了給建議，我還能怎麼聽？",
+      "detail": "傾聽與陪伴",
+      "help": [
+        "練習怎麼說",
+        "找到下一步"
+      ],
+      "topics": {
+        "人際關係": "想關心對方，卻不知道怎麼做",
+        "情緒": "別人的情緒讓我好累"
+      }
+    }
   },
   {
     "ep": "EP27",
@@ -4884,7 +6158,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP27/",
-    "videoUrl": "https://www.youtube.com/watch?v=ka7-EK6MDgo"
+    "videoUrl": "https://www.youtube.com/watch?v=ka7-EK6MDgo",
+    "guide": {
+      "question": "一個人的時候特別沒安全感，我能怎麼陪自己？",
+      "detail": "孤單與支持",
+      "help": [
+        "安定情緒"
+      ],
+      "topics": {
+        "情緒": "覺得孤單，不知道能找誰",
+        "自我": "不清楚自己的感受和需要"
+      }
+    }
   },
   {
     "ep": "EP28",
@@ -4932,7 +6217,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP28/",
-    "videoUrl": "https://www.youtube.com/watch?v=t2mPjfhFwhc"
+    "videoUrl": "https://www.youtube.com/watch?v=t2mPjfhFwhc",
+    "guide": {
+      "question": "總覺得做得不夠好，改到什麼程度才可以交出去？",
+      "detail": "完美主義",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "自我": "總在比較，覺得自己不夠好",
+        "學習": "怕考差、報告出錯或做得不夠好"
+      }
+    }
   },
   {
     "ep": "EP24",
@@ -4981,7 +6278,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP24/",
-    "videoUrl": "https://www.youtube.com/watch?v=VtjJ8rcoXrY"
+    "videoUrl": "https://www.youtube.com/watch?v=VtjJ8rcoXrY",
+    "guide": {
+      "question": "我現在很生氣，怎麼表達才不會傷人？",
+      "detail": "情緒快失控",
+      "help": [
+        "練習怎麼說",
+        "安定情緒"
+      ],
+      "topics": {
+        "情緒": "快氣炸了，怕自己衝動",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP120",
@@ -5030,7 +6339,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP120/",
-    "videoUrl": "https://youtu.be/zng7b5YoEaw?si=dhUzLtkgJHw3WuFO"
+    "videoUrl": "https://youtu.be/zng7b5YoEaw?si=dhUzLtkgJHw3WuFO",
+    "guide": {
+      "question": "對方一遇到問題就躲起來，我還要繼續等嗎？",
+      "detail": "關係去留",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "感情": "總是我在讓，還要繼續嗎",
+        "人際關係": "不想答應，又怕得罪人"
+      }
+    }
   },
   {
     "ep": "EP97",
@@ -5063,7 +6384,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP97/",
-    "videoUrl": "https://www.youtube.com/watch?v=bpf6lna8eaU"
+    "videoUrl": "https://www.youtube.com/watch?v=bpf6lna8eaU",
+    "guide": {
+      "question": "老是說「等一下再做」，怎麼請 AI 幫我排出何時開始、先做什麼？",
+      "detail": "拖延與啟動",
+      "help": [
+        "找到下一步",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "生活習慣": "想做卻一直拖",
+        "社會與資訊": "想用"
+      }
+    }
   },
   {
     "ep": "EP98",
@@ -5096,7 +6429,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP98/",
-    "videoUrl": "https://www.youtube.com/watch?v=RSO3fv21spo"
+    "videoUrl": "https://www.youtube.com/watch?v=RSO3fv21spo",
+    "guide": {
+      "question": "職業測驗推薦的工作，真的適合我每天做嗎？",
+      "detail": "職涯與能力",
+      "help": [
+        "判斷與選擇",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "工作": "不知道自己適合什麼工作",
+        "自我": "不知道自己適合什麼、想過什麼生活"
+      }
+    }
   },
   {
     "ep": "EP100",
@@ -5130,7 +6475,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP100/",
-    "videoUrl": "https://www.youtube.com/watch?v=mcT71rLSoEk"
+    "videoUrl": "https://www.youtube.com/watch?v=mcT71rLSoEk",
+    "guide": {
+      "question": "明明已經有方向了，為什麼我還是不敢選？",
+      "detail": "風險與變數",
+      "help": [
+        "了解原因",
+        "釐清需求"
+      ],
+      "topics": {
+        "自我": "很難做決定，選了又後悔"
+      }
+    }
   },
   {
     "ep": "EP70",
@@ -5165,7 +6521,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP70/",
-    "videoUrl": "https://www.youtube.com/watch?v=UTLsZctmy1M"
+    "videoUrl": "https://www.youtube.com/watch?v=UTLsZctmy1M",
+    "guide": {
+      "question": "看到別人都在拚，我就連休息都覺得有罪惡感，怎麼辦？",
+      "detail": "比較與期待",
+      "help": [
+        "安定情緒",
+        "整理感受與想法"
+      ],
+      "topics": {
+        "情緒": "老是比較，覺得自己不夠好",
+        "自我": "總在比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP127",
@@ -5203,7 +6571,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP127/",
-    "videoUrl": "https://www.youtube.com/watch?v=KDbxhNm97Uk"
+    "videoUrl": "https://www.youtube.com/watch?v=KDbxhNm97Uk",
+    "guide": {
+      "question": "跟不熟的人打完招呼就沒話了，下一句能聊什麼？",
+      "detail": "開不了口",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "想認識人，卻不知道怎麼聊"
+      }
+    }
   },
   {
     "ep": "EP128",
@@ -5249,7 +6627,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP128/",
-    "videoUrl": "https://www.youtube.com/watch?v=-ySbFhoEEzw"
+    "videoUrl": "https://www.youtube.com/watch?v=-ySbFhoEEzw",
+    "guide": {
+      "question": "面試快到了，我該多花時間打理外表，還是練習回答？",
+      "detail": "面試與履歷",
+      "help": [
+        "判斷與選擇",
+        "找到下一步"
+      ],
+      "topics": {
+        "工作": "履歷和面試，不知道怎麼準備",
+        "自我": "總在比較，覺得自己不夠好"
+      }
+    }
   },
   {
     "ep": "EP12",
@@ -5284,7 +6674,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP12/",
-    "videoUrl": "https://www.youtube.com/watch?v=hIGE8LkuQIE"
+    "videoUrl": "https://www.youtube.com/watch?v=hIGE8LkuQIE",
+    "guide": {
+      "question": "剛到新環境誰都不認識，怎麼交到第一個朋友？",
+      "detail": "新環境交友",
+      "help": [
+        "找到下一步",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "想認識人，卻不知道怎麼聊"
+      }
+    }
   },
   {
     "ep": "EP1",
@@ -5321,7 +6722,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP1/",
-    "videoUrl": "https://www.youtube.com/watch?v=VjRymMJ-Yjw"
+    "videoUrl": "https://www.youtube.com/watch?v=VjRymMJ-Yjw",
+    "guide": {
+      "question": "心裡一團亂，我怎麼知道自己到底是什麼感覺？",
+      "detail": "感受說不清",
+      "help": [
+        "整理感受與想法",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "情緒": "心裡很亂，說不出什麼感覺",
+        "自我": "不清楚自己的感受和需要"
+      }
+    }
   },
   {
     "ep": "EP10",
@@ -5357,7 +6770,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP10/",
-    "videoUrl": "https://www.youtube.com/watch?v=9MmGSDfFs08"
+    "videoUrl": "https://www.youtube.com/watch?v=9MmGSDfFs08",
+    "guide": {
+      "question": "分手後一直想聯絡對方，我可以怎麼度過這段時間？",
+      "detail": "分手與失落",
+      "help": [
+        "安定情緒",
+        "找到下一步"
+      ],
+      "topics": {
+        "感情": "面對分手，總想弄懂發生了什麼",
+        "情緒": "面對分手或告別，心裡放不下"
+      }
+    }
   },
   {
     "ep": "EP11",
@@ -5393,7 +6818,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP11/",
-    "videoUrl": "https://www.youtube.com/watch?v=Q3q6qBVWa6o"
+    "videoUrl": "https://www.youtube.com/watch?v=Q3q6qBVWa6o",
+    "guide": {
+      "question": "都上大學了，怎麼跟爸媽談才能多一點自由？",
+      "detail": "自主與界線",
+      "help": [
+        "練習怎麼說",
+        "釐清需求"
+      ],
+      "topics": {
+        "家庭": "想讓爸媽多給我一點自由",
+        "人際關係": "不想答應，又怕得罪人"
+      }
+    }
   },
   {
     "ep": "EP2",
@@ -5441,7 +6878,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP2/",
-    "videoUrl": "https://www.youtube.com/watch?v=IMP-t9vSvsA"
+    "videoUrl": "https://www.youtube.com/watch?v=IMP-t9vSvsA",
+    "guide": {
+      "question": "明天就要上台報告了，我緊張到做不了事怎麼辦？",
+      "detail": "緊張與壓力",
+      "help": [
+        "安定情緒",
+        "找到下一步"
+      ],
+      "topics": {
+        "情緒": "壓力太大，快撐不住了",
+        "學習": "怕考差、報告出錯或做得不夠好"
+      }
+    }
   },
   {
     "ep": "EP5",
@@ -5483,7 +6932,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP5/",
-    "videoUrl": "https://www.youtube.com/watch?v=XztzkoNaxrE"
+    "videoUrl": "https://www.youtube.com/watch?v=XztzkoNaxrE",
+    "guide": {
+      "question": "第一次去實習，報到前要準備什麼？",
+      "detail": "實習適應",
+      "help": [
+        "找到下一步"
+      ],
+      "topics": {
+        "工作": "快去實習了，怕自己應付不來",
+        "學習": "要實習或畢業了，還沒準備好"
+      }
+    }
   },
   {
     "ep": "EP3",
@@ -5529,7 +6989,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP3/",
-    "videoUrl": "https://www.youtube.com/watch?v=bcvp2JJ2Dm0"
+    "videoUrl": "https://www.youtube.com/watch?v=bcvp2JJ2Dm0",
+    "guide": {
+      "question": "從來沒談過戀愛，遇到喜歡的人要怎麼開始？",
+      "detail": "不知道怎麼靠近",
+      "help": [
+        "找到下一步",
+        "練習怎麼說"
+      ],
+      "topics": {
+        "感情": "喜歡一個人，怎麼靠近",
+        "人際關係": "想認識人，卻不知道怎麼聊"
+      }
+    }
   },
   {
     "ep": "EP8",
@@ -5577,7 +7049,19 @@
       ]
     },
     "worksheetUrl": "worksheets/EP8/",
-    "videoUrl": "https://www.youtube.com/watch?v=w_7dZv0kWZw"
+    "videoUrl": "https://www.youtube.com/watch?v=w_7dZv0kWZw",
+    "guide": {
+      "question": "每次吵完架都冷戰，怎麼打破僵局？",
+      "detail": "吵架與冷戰",
+      "help": [
+        "練習怎麼說",
+        "找到下一步"
+      ],
+      "topics": {
+        "感情": "吵架或冷戰，不知道怎麼和好",
+        "人際關係": "意見不合，越講越僵"
+      }
+    }
   },
   {
     "ep": "EP130",
@@ -5623,7 +7107,17 @@
       ]
     },
     "worksheetUrl": "worksheets/EP130/",
-    "videoUrl": "https://www.youtube.com/watch?v=e4XOsqAIwXA"
+    "videoUrl": "https://www.youtube.com/watch?v=e4XOsqAIwXA",
+    "guide": {
+      "question": "每次請人幫忙都被問「你到底要問什麼」，我該怎麼說清楚？",
+      "detail": "不知道怎麼求助",
+      "help": [
+        "練習怎麼說"
+      ],
+      "topics": {
+        "人際關係": "有話說不出口，不知道怎麼求助"
+      }
+    }
   },
   {
     "ep": "EP131",
@@ -5663,6 +7157,18 @@
       ]
     },
     "worksheetUrl": "worksheets/EP131/",
-    "videoUrl": "https://www.youtube.com/watch?v=K6qXcUKWUvY"
+    "videoUrl": "https://www.youtube.com/watch?v=K6qXcUKWUvY",
+    "guide": {
+      "question": "為了讓別人覺得我很厲害，花這麼多時間值得嗎？",
+      "detail": "比較與期待",
+      "help": [
+        "判斷與選擇",
+        "釐清需求"
+      ],
+      "topics": {
+        "自我": "總在比較，覺得自己不夠好",
+        "人際關係": "不想答應，又怕得罪人"
+      }
+    }
   }
 ]

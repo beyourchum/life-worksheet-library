@@ -105,6 +105,13 @@ function createResult(match) {
   const summary = document.createElement('p');
   summary.className = 'result-summary';
   appendHighlightedText(summary, item.summary || '', highlightTerms);
+  if (item.guide) {
+    const question = document.createElement('p');
+    question.className = 'reader-question';
+    const extended = area === '家庭' && Object.keys(item.guide.topics)[0] !== area;
+    appendHighlightedText(question, (extended ? '家庭延伸練習 · ' : '') + item.guide.question, highlightTerms);
+    mainCell.append(question);
+  }
   mainCell.append(title, summary);
   if (reasons.length) {
     const matchDetail = document.createElement('p');
@@ -205,6 +212,79 @@ categoryPrevious.addEventListener('click', () => scrollCategories(-1));
 categoryNext.addEventListener('click', () => scrollCategories(1));
 window.addEventListener('resize', updateCategoryScrollControls);
 
+let area = '', concern = '', help = '';
+const byId = id => document.getElementById(id);
+const uniqueLabels = values => [...new Set(values.filter(Boolean))];
+function inArea(item) {
+  return !area || Boolean(item.guide?.topics[area]);
+}
+function inConcern(item) {
+  return inArea(item) && (!concern || item.guide.topics[area] === concern);
+}
+function fitsGuide(item) {
+  return inConcern(item) && (!help || item.guide?.help.includes(help));
+}
+
+function choices(id, labels, selected, choose) {
+  const group = byId(id);
+  const focused = group.contains(document.activeElement);
+  group.replaceChildren(...labels.map(label => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = label || '不限';
+    if (selected !== null) button.setAttribute('aria-pressed', String(selected === label));
+    button.onclick = () => choose(label);
+    return button;
+  }));
+  if (focused) group.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+}
+
+function renderGuide() {
+  const areas = uniqueLabels(worksheets.flatMap(item => Object.keys(item.guide?.topics || {})));
+  choices('areas', ['', ...areas], area, label => {
+    area = label;
+    concern = help = '';
+    applyGuide();
+  });
+  byId('concern-line').hidden = !area;
+  const topics = uniqueLabels(worksheets.map(item => item.guide?.topics[area]));
+  choices('concerns', ['', ...topics], concern, label => {
+    concern = label;
+    help = '';
+    applyGuide();
+  });
+  const available = worksheets.filter(inConcern);
+  const options = uniqueLabels(available.flatMap(item => item.guide?.help || []));
+  choices('helps', ['', ...options], help, label => {
+    help = label;
+    applyGuide();
+  });
+  const examples = worksheets.filter(item => fitsGuide(item) && (!selectedCategory || item.category === selectedCategory)).map(item => item.guide?.question).filter(Boolean);
+  choices('examples', examples.slice(0, 3), null, question => {
+    search.value = question;
+    applyGuide();
+    byId('results-title').focus();
+  });
+}
+
+function applyGuide() {
+  byId('clear-guide').textContent = '清除條件';
+  selectedCategory = '';
+  updateCategoryState();
+  renderGuide();
+  refresh();
+}
+function clearFilters(category = '') {
+  area = concern = help = search.value = '';
+  selectedCategory = category;
+  byId('clear-guide').textContent = category ? '清除章節篩選' : '清除條件';
+  sort.value = 'recommended';
+  updateCategoryState();
+  renderGuide();
+  refresh();
+}
+byId('clear-guide').onclick = () => clearFilters();
+
 function renderCategories() {
   const counts = new Map(categoryLabels.map((label) => [label, 0]));
   worksheets.forEach((item) => counts.set(item.category, (counts.get(item.category) || 0) + 1));
@@ -222,7 +302,7 @@ function renderCategories() {
     count.textContent = `${label ? counts.get(label) : worksheets.length} 篇`;
     button.append(name, count);
     button.setAttribute('aria-label', `${name.textContent}，${count.textContent}`);
-    button.addEventListener('click', () => { selectedCategory = label; updateCategoryState(); refresh(); });
+    button.addEventListener('click', () => { clearFilters(label); byId('results-title').focus(); });
     return button;
   };
   categories.replaceChildren(...categoryLabels.map(createCategoryButton));
@@ -232,6 +312,8 @@ function renderCategories() {
 }
 
 function renderPage() {
+  byId('see-results').textContent = '查看 ' + matches.length + ' 筆結果 ↓';
+  byId('results-title').textContent = [selectedCategory, area, concern, help].filter(Boolean).join(' ／ ') || (search.value.trim() ? '搜尋結果' : 'LIBRARY / 所有生活靈感');
   const pageCount = Math.max(1, Math.ceil(matches.length / pageSize));
   pageNumber = Math.max(1, Math.min(pageNumber, pageCount));
   const start = (pageNumber - 1) * pageSize;
@@ -286,10 +368,10 @@ async function refresh() {
       status.textContent = '正在搜尋…';
       await loadSearch();
       if (request !== revision) return;
-      ({ matches, matchMode } = SearchCore.searchWorksheets(worksheets, query, selectedCategory, searchConfig));
+      ({ matches, matchMode } = SearchCore.searchWorksheets(worksheets.filter(fitsGuide), query, selectedCategory, searchConfig));
     } else {
       matchMode = 'all';
-      matches = worksheets.filter((item) => !selectedCategory || item.category === selectedCategory)
+      matches = worksheets.filter(fitsGuide).filter((item) => !selectedCategory || item.category === selectedCategory)
         .map((item) => ({ item, reasons: [], highlightTerms: [] }));
     }
     const direction = sort.value === 'oldest' ? 1 : -1;
@@ -324,6 +406,7 @@ function loadCatalog() {
     debounceMs = catalog.searchDebounceMs;
     ready = true;
     renderCategories();
+    renderGuide();
     inspirationBook.setAttribute('aria-busy', 'false');
     openInspiration.disabled = false;
     return refresh();
@@ -342,12 +425,12 @@ function scheduleSearch() {
 search.addEventListener('compositionstart', () => { composing = true; clearTimeout(timer); ++revision; });
 search.addEventListener('compositionend', () => { composing = false; scheduleSearch(); });
 search.addEventListener('input', scheduleSearch);
-searchForm.addEventListener('submit', (event) => { event.preventDefault(); if (!composing) refresh(); });
+searchForm.addEventListener('submit', (event) => { event.preventDefault(); if (!composing) { refresh(); byId('results-title').focus(); } });
 sort.addEventListener('change', refresh);
 previous.addEventListener('click', () => changePage(pageNumber - 1));
 next.addEventListener('click', () => changePage(pageNumber + 1));
 pageSelect.addEventListener('change', () => changePage(Number(pageSelect.value)));
-resetButton.addEventListener('click', () => { search.value = ''; selectedCategory = ''; sort.value = 'recommended'; updateCategoryState(); refresh(); search.focus(); });
+resetButton.addEventListener('click', () => { clearFilters(); search.focus(); });
 retry.addEventListener('click', () => { if (ready) refresh(); else loadCatalog(); });
 openInspiration.addEventListener('click', () => revealInspiration());
 anotherInspiration.addEventListener('click', revealAnotherInspiration);

@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <a class="skip-link" href="#search-folder">跳到搜尋</a>
+  <a class="skip-link" href="#explore">跳到搜尋</a>
   <header class="site-header">
     <nav class="site-nav" aria-label="主要導覽"><a href="#inspiration">翻開靈感</a><a href="#explore">尋找線索</a></nav>
     <p class="edition">KNOWLEDGE INDEX<br>TAIPEI · 2026</p>
@@ -63,30 +63,21 @@
     <section id="explore" class="filter-section" aria-labelledby="filter-title">
       <div class="chapter-heading">
         <div class="section-label"><span>02</span><p>CHAPTERS / 生活章節</p></div>
-        <div><h2 id="filter-title">從一個主題開始</h2><p>像翻目錄一樣，選一個此刻最想處理的生活章節。</p></div>
+        <div><h2 id="filter-title">最近有什麼事困擾著你？</h2><p>直接搜尋，或從生活領域開始。每一步都可以跳過。</p></div>
       </div>
-      <div class="category-directory">
-        <div class="category-directory-heading">
-          <p>左右滑動，翻閱所有生活章節</p>
-          <div class="category-scroll-controls" aria-label="捲動生活章節">
-            <button id="category-scroll-previous" type="button" aria-label="向左查看生活章節" disabled><span aria-hidden="true">←</span></button>
-            <button id="category-scroll-next" type="button" aria-label="向右查看生活章節" disabled><span aria-hidden="true">→</span></button>
-          </div>
-        </div>
-        <div id="categories" class="categories" aria-label="依主題篩選，可左右滑動" tabindex="0"></div>
-      </div>
-      <div class="explore-utilities">
-        <div id="all-category" class="all-category"></div>
-        <section class="search-section" aria-label="搜尋更多生活線索">
-          <details id="search-folder" class="search-folder">
-            <summary><span class="search-folder-title"><strong>找不到合適的主題？</strong><small>搜尋更多生活線索</small></span><span class="search-folder-action">展開搜尋 <span aria-hidden="true">＋</span></span></summary>
-            <form id="search-form" class="search-form" role="search">
-              <label id="search-label" for="search">寫下你想找的問題或關鍵字</label>
-              <div class="search-control"><input id="search" type="search" placeholder="例如：不想上班、總是拖延、容易想太多" autocomplete="off" aria-describedby="search-hint"><button id="search-button" type="submit" aria-label="搜尋"><span>SEARCH</span><span aria-hidden="true">→</span></button></div>
+      <div class="finder">
+        <form id="search-form" class="search-form" role="search">
+              <label id="search-label" for="search">搜尋問題、關鍵字或集數</label>
+              <div class="search-control"><input id="search" type="search" placeholder="例如：容易想太多、拖延、EP68" autocomplete="off" aria-describedby="search-hint"><button id="search-button" type="submit" aria-label="搜尋"><span>SEARCH</span><span aria-hidden="true">→</span></button></div>
               <p id="search-hint">搜尋內容只用來尋找站內線索，不會被儲存。</p>
             </form>
-          </details>
-        </section>
+        <div class="guide-line"><h3 id="area-label">生活領域</h3><div id="areas" role="group" aria-labelledby="area-label" class="choices"></div></div>
+        <div class="guide-line" id="concern-line" hidden><h3 id="concern-label">常見困擾</h3><div id="concerns" role="group" aria-labelledby="concern-label" class="choices"></div></div>
+        <div class="guide-line"><h3 id="help-label">想得到什麼幫助？</h3><div id="helps" role="group" aria-labelledby="help-label" class="choices"></div></div>
+        <details id="search-folder"><summary>不知道怎麼問？點選相關問句</summary>
+          <div id="examples" class="choices"></div>
+        </details>
+        <div class="guide-actions"><button type="button" id="clear-guide">清除條件</button><a href="#chapters">按原章節找</a><a href="#results-title" id="see-results">查看結果 ↓</a></div>
       </div>
     </section>
     <section class="result-section" aria-labelledby="results-title">
@@ -99,6 +90,19 @@
       <p id="empty" class="empty" hidden><span id="empty-message">找不到符合的內容，請換個說法，或是隨意逛逛 ↓ </span><br><button id="reset-button" type="button">重設搜尋與篩選 →</button></p>
       <noscript><p class="empty">請啟用 JavaScript，以搜尋影片與學習單。</p></noscript>
     </section>
+    <section id="chapters" class="filter-section" aria-label="原生活章節">
+      <div class="category-directory">
+        <div class="category-directory-heading">
+          <p>按原生活章節找 · 左右滑動，選取後回到結果</p>
+          <div class="category-scroll-controls" aria-label="捲動生活章節">
+            <button id="category-scroll-previous" type="button" aria-label="向左查看生活章節" disabled><span aria-hidden="true">←</span></button>
+            <button id="category-scroll-next" type="button" aria-label="向右查看生活章節" disabled><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <div id="categories" class="categories" aria-label="依主題篩選，可左右滑動" tabindex="0"></div>
+      </div>
+      <div id="all-category" class="all-category"></div>
+    </section>
   </main>
   <footer id="about" class="site-footer">
     <p class="footer-mark"><a href="https://www.youtube.com/@socialtalk24" target="_blank" rel="noopener noreferrer" aria-label="前往碩說說 YouTube 頻道首頁">碩說說 @socialtalk24</a></p>
@@ -106,6 +110,6 @@
     <div class="footer-note"><p>EDUCATIONAL USE</p><p>本站提供教育內容，不是心理診斷或緊急服務。如有傷害自己或他人的想法，請立即聯絡可信任的人、學校諮商中心、資源教室或當地緊急求助單位。</p></div>
   </footer>
   <script src="assets/search-core.js" defer></script>
-  <script src="assets/site.js?v=20260918-3" defer></script>
+  <script src="assets/site.js?v=20261223-1" defer></script>
 </body>
 </html>
