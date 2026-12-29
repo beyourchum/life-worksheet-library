@@ -94,6 +94,11 @@
   });
   const controls = [...worksheet.querySelectorAll("input, textarea")];
   const promptBindings = {
+    EP133: [
+      ["[name=life]", "#ep133-f7"], ["[name=why]", "#ep133-f11"],
+      ["#ep133-f77"], ["#ep133-f100"], ["#ep133-f119"],
+      ["#ep133-f106"], ["#ep133-f108"], ["[name=loss]"],
+    ],
     EP129: [
       [".focus-meaning", "#ep129-focus-why"], ["[name=ep129-dimension]"],
       [".dimension-question"], ["[data-prompt-label]"],
