@@ -94,6 +94,10 @@
   });
   const controls = [...worksheet.querySelectorAll("input, textarea")];
   const promptBindings = {
+    EP134: [
+      ["[name=stage]", "#stageExtra"], ["[name=feeling]", "#feelingExtra"],
+      ["[name=change]", "#changeExtra"], ["#memory22"],
+    ],
     EP133: [
       ["[name=life]", "#ep133-f7"], ["[name=why]", "#ep133-f11"],
       ["#ep133-f77"], ["#ep133-f100"], ["#ep133-f119"],
